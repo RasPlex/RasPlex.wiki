@@ -22,4 +22,4 @@ Sorry - No. This is a filesystem limitation of [SquashFS](https://en.wikipedia.o
 
 #### Is there an easy way to test custom PlexHT builds?
 
-YES. Due to it's not possible to modify the system partition we added some tweaks to allow easier testing of PlexHT. See[[custom PlexHT buils]] for details.
+YES. Due to it's not possible to modify the system partition we added some tweaks to allow easier testing of PlexHT. See [[custom PlexHT buils]] for details.
