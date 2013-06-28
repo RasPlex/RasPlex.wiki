@@ -1,10 +1,10 @@
 # Setting up GPIO IR Receiver
 
 
-_NOTE_: Versions 0.1.32 and above will only require steps 5 and 6 for some remotes!!!
+**_NOTE_: Versions 0.1.32 and above will only require steps 5 and 6 for some remotes!!!**
 (Some popular remotes will work out of the box: Apple Silver, MCE and XBox remote)
 
-_Update_: Looks like things are not fully fixed yet. You may still need steps 4 - 6 for some remotes. Pay special attention to step 5.1 as this is very important.
+**_Update_:** Looks like things are not fully fixed yet. You may still need steps 4 - 6 for some remotes. Pay special attention to step 5.1 as this is very important.
 
 ## Hardware setup
 
