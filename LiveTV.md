@@ -1,5 +1,3 @@
-# Live TV
-
 RasPlex (>=0.1.31) has basic support for LiveTV built-in. It can act as LiveTV frontend like XBMC does.
 
 You can run also your TV-Backend on RasPlex by using tvheadend (installed via the OpenELEC add-on). See the OpenELEC wiki for more details on how to do this.
