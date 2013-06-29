@@ -1,4 +1,4 @@
-Setting up GPIO LCD Display
+Setup Instructions
 ===========================
 
 Rasplex is capable of displaying menu's and other information on a small LCD display. There are a number if these small LCD displays available to plug into the Raspberry Pi and they are inexpensive.  This walk-though will cover the HD44780 based displays that are connected directly to the Raspberry Pi's GPIO port.
