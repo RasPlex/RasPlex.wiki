@@ -1,10 +1,10 @@
-# Overview
+## Overview
 
 By default RasPlex uses HDMI, but many users would like to use the Analog outputs. 
 
 We will try to come up with a better solution, but for the time being you must manually force RasPlex to go to SDTV mode.
 
-# How to do this
+## How to do this
 
 You need to edit the Raspberry Pi config.txt file to do this. 
 
@@ -21,13 +21,13 @@ You must select an SDTV mode and SDTV aspect to suit your needs:
     sdtv_aspect=2  14:9
     sdtv_aspect=3  16:9
 
-## On your PC
+### On your PC
 
 After flashing RasPlex to an SD card, the Linux partition that RasPlex lives on will not show up on your computer (unless you run Linux). However, the configuration file lives on a FAT32 partition, which is readable and writeable by both OS-X and Windows.
 
 You can simply open the config.txt with a text editor, and make the necessary changes.
 
-## By SSH
+### By SSH
 
 You can ssh into RasPlex and modify the config file with vi or nano
 
