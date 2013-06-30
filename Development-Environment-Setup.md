@@ -33,12 +33,14 @@ In order to get this environement you will need to get [VirtualBox](https://www.
 
 3. Install all dependencies
     * Install all dependencies via aptitude:
-`sudo aptitude install openssh-server avahi-daemon avahi-utils g++ nasm flex bison gawk gperf autoconf automake m4 cvs libtool byacc texinfo gettext zlib1g-dev libncurses5-dev git-core build-essential xsltproc libexpat1-dev zip autopoint xfonts-utils libxml-parser-perl parted dosfstools default-jre`
+```
+sudo aptitude install openssh-server avahi-daemon avahi-utils g++ nasm flex bison gawk gperf autoconf automake m4 cvs libtool byacc texinfo gettext zlib1g-dev libncurses5-dev git-core build-essential xsltproc libexpat1-dev zip autopoint xfonts-utils libxml-parser-perl parted dosfstools default-jre
+```
 
 
 4. Get the RasPlex sources
     * Get the sources via git
-`git clone git@github.com:dalehamel/OpenELEC.tv.git`
+`git clone git@github.com:RasPlex/OpenELEC.tv.git`
 
 
 At this point you Dev VM should be ready.
@@ -74,10 +76,10 @@ git pull
 ~~~~~~~~
 
 
-Finally start the build specifying the version (1.0.26 in the example below).
+Finally start the build specifying the version (0.1.36 in the example below).
 
 ~~~~~~~~
-./dobuild.sh -v 1.0.26
+./dobuild.sh -v 0.0.36
 ~~~~~~~~
 
 
