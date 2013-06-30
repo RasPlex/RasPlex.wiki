@@ -1,5 +1,3 @@
-# Guides
-
 
   * [Updating RasPlex without a full reflash](Update)
   * [Setting up GPIO IR Receiver](GPIO-IR)
