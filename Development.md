@@ -1,8 +1,8 @@
-## Development FAQ
+## FAQ
 
 #### How to setup a build environment?
 
-Just follow the instructions [here](http://wiki.openelec.tv/index.php?title=Building_and_Installing_OpenELEC_for_Raspberry_Pi) and use our OpenELEC repository instead: https://github.com/dalehamel/OpenELEC.tv
+Just follow the instructions [here](http://wiki.openelec.tv/index.php?title=Building_and_Installing_OpenELEC_for_Raspberry_Pi) and use our OpenELEC repository instead: https://github.com/RasPlex/OpenELEC.tv
 
 
 #### Is there a developer image?
