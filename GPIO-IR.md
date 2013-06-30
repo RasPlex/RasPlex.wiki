@@ -1,11 +1,11 @@
-#Setup Instructions
+## Setup Instructions
 
 **_NOTE_: Versions 0.1.32 and above will only require steps 5 and 6 for some remotes!!!**
 (Some popular remotes will work out of the box: Apple Silver, MCE and XBox remote)
 
 **_Update_:** Looks like things are not fully fixed yet. You may still need steps 4 - 6 for some remotes. Pay special attention to step 5.1 as this is very important.
 
-## Hardware setup
+### Hardware setup
 
 Connect the Receiver Pins with your RPi as follows:
 
@@ -17,16 +17,16 @@ Pinout details can be found at <http://www.panu.it/raspberry/>
 
 Additional useful info can be fount at <http://aron.ws/projects/lirc_rpi/>
 
-## RasPlex setup
+### RasPlex setup
 
 This walk-though has been verified on an Intel Mac Laptop running 10.8.2 to enable an Apple Silver Remote (A1294) though any remote will work with this walkthrough.
  
-### Step 1: Access your RasPlex
+#### Step 1: Access your RasPlex
 
 Use Terminal to SSH into RasPlex
 Default username should be "root" and the default password should be "rasplex"
 
-### Step 2: Add module
+#### Step 2: Add module
 
 _This step is not required anymore! (Version >= 0.1.32)_
 
@@ -47,7 +47,7 @@ Save and exit.
 
 Now reboot your device.
 
-### Step 3: Verify module is working
+#### Step 3: Verify module is working
 
 To check if the module is working:
 `ls -l /dev/lir*`
@@ -70,7 +70,7 @@ This was my result and again yours may vary:
 
 As you can see everything is working.
 
-### Step 4: Creating your lircd.conf file
+#### Step 4: Creating your lircd.conf file
 
 We're now going to use the command "irrecord" to capture the key presses from you remote and assign them each a name which is then used by XBMC to create an action.
 It is useful to get a list of available commands which XBMC can use, which you can then enter when the irrecord program asks for them.
@@ -137,7 +137,7 @@ You should see something like this when you open the file `/storage/.config/lirc
 
 Obviously your output will look different depending on the remote you use to record your commands.
 
-### Step 5: Setup your Lircmap.xml file
+#### Step 5: Setup your Lircmap.xml file
 
 Next we will need to create an XML makking file to map your keys.
 This file is kept in `/storage/.plexht/userdata/Lircmap.xml` and should look something like this:
@@ -156,7 +156,7 @@ This file is kept in `/storage/.plexht/userdata/Lircmap.xml` and should look som
 
 Again your output will look different depending on the keys you map.
 
-### Step 5.1: For RasPlex 0.1.32 or newer.
+#### Step 5.1: For RasPlex 0.1.32 or newer.
 
 We need to add a special file that will override the default location of the built in lircd.conf
 
@@ -167,6 +167,6 @@ Now add the following line:
 
     SUBSYSTEM=="lirc", DRIVERS=="lirc_rpi", ENV{lircd_driver}="default", ENV{lircd_conf}="/storage/.config/lircd.conf"
 
-### Step 6: Reboot and enjoy
+#### Step 6: Reboot and enjoy
 
 Finally reboot your Pi and you should now be able to enjoy using your remote with RasPlex though your GPIO IR Receiver.
