@@ -21,6 +21,16 @@ You must select an SDTV mode and SDTV aspect to suit your needs:
     sdtv_aspect=2  14:9
     sdtv_aspect=3  16:9
 
+You have to disable the HDMI output commenting out the following parameter:
+
+    hdmi_force_hotplug=1
+    hdmi_drive=2
+
+In this way
+
+    #hdmi_force_hotplug=1
+    #hdmi_drive=2
+
 ### On your PC
 
 After flashing RasPlex to an SD card, the Linux partition that RasPlex lives on will not show up on your computer (unless you run Linux). However, the configuration file lives on a FAT32 partition, which is readable and writeable by both OS-X and Windows.
