@@ -40,7 +40,8 @@ sudo aptitude install openssh-server avahi-daemon avahi-utils g++ nasm flex biso
 
 4. Get the RasPlex sources
     * Get the sources via git
-`git clone git@github.com:RasPlex/OpenELEC.tv.git`
+`git clone https://github.com/RasPlex/OpenELEC.tv.git` (read-only)
+`git clone git@github.com:RasPlex/OpenELEC.tv.git` (for devs with write capabilities)
 
 
 At this point you Dev VM should be ready.
