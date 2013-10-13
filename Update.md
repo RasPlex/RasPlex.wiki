@@ -9,6 +9,17 @@ Version 0.1.30 and newer have a RasPlex update plugin built-in. Just go to `sett
 
 The update takes some time and you'll get notifications to be able to follow the upgrade progress and steps. After everything was downloaded and extracted you'll get a reboot prompt. Choose reboot to instantly reboot your pi or just do the reboot any time later.
 
+### Directly from the Pi using ssh: without saving a copy of the archive
+This method gives you the advantages of not leaving any extra files around and can be completed even if you are low on space.
+<br>First, login via ssh/putty
+##### Switch to the root user: 
+`su -` (password: rasplex)
+##### Download and extract just the required update files:
+`wget http://sourceforge.net/projects/rasplex/files/autoupdate/rasplex/rasplex-RPi.arm-<version>.tar/download -O - | tar -xv */target`
+##### Move the 4 update files to the update directory:
+`mv */target/* /storage/.update/`
+<br>`reboot`
+
 
 ### Fully manual update
 #### Step 1: Download the archive
@@ -24,7 +35,7 @@ Just choose the version you wan't to install and download the file (either direc
 Just use your favorite unpacker on Windows (i.e. 7zip) and Mac OS X (i.e. Unarchiver).
 
 On Linux or directly on the Pi just use the following command:
-`bzip2 -d rasplex-RPi.arm-<version>.tar.bz2`
+`tar -xjf rasplex-RPi.arm-<version>.tar.bz2`
 
 #### Step 3: Install the update
 
