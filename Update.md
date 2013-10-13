@@ -9,7 +9,7 @@ Version 0.1.30 and newer have a RasPlex update plugin built-in. Just go to `sett
 
 The update takes some time and you'll get notifications to be able to follow the upgrade progress and steps. After everything was downloaded and extracted you'll get a reboot prompt. Choose reboot to instantly reboot your pi or just do the reboot any time later.
 
-### Directly from the Pi using ssh: without saving a copy of the archive
+### Directly from the Pi using SSH: without saving a copy of the archive
 This method gives you the advantages of not leaving any extra files around and can be completed even if you are low on space.
 <br>First, login via ssh/putty
 ##### Switch to the root user: 
