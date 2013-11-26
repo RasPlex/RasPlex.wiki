@@ -3,7 +3,7 @@
 Thanks for choosing to help with RasPlex - we'll have you up and running in no time.
 
 
-## Topics
+## Advanced Topics
 
 * [[Update system]] - Details on how the autoupdate system works
 
