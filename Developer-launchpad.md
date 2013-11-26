@@ -11,7 +11,7 @@ Thanks for choosing to help with RasPlex - we'll have you up and running in no t
 
 ## Development environment setup
 
-We describe [here](wiki/Development-Environment-Setup) how to setup the build and debug environment for rasplex.
+We describe [[Development-Environment-Setup]] how to setup the build and debug environment for rasplex.
 
 ## FAQ 
 
