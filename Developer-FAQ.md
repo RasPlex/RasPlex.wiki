@@ -1,6 +1,4 @@
-## Dokumentation
 
-[[Update system]]
 
 ## FAQ
 
