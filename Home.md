@@ -1,6 +1,26 @@
 Welcome to the rasplex wiki!
 
-## Getting Started
+## Helping Out
+
+One of the most common questions we get from users is how they can help out.
+
+Since many of our users are non-technical, they think that there is nothing they can do. In reality, anyone can help with RasPlex.
+
+If you want to help, and have no or limited technical skills, keep reading to find out how to be a community advocate or tester!
+
+And if you **are** technically savvy, we would of course love you to join us in on the front lines in development :)
+
+### As a community advocate
+
+If you:
++ Don't have a lot of technical skills but love Plex and RasPlex
++ Know how to use the interwebs
++ Have twitter, facebook, plex forum, tumblr, etc accounts
++ Want to help out
+
+Then you could be a great community advocate!
+
+We can always use people who want to help with community advocacy! [[GettingStartedAdvocate]]
 
 ### As a tester
 
