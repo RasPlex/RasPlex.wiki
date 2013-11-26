@@ -20,7 +20,7 @@ If you:
 
 Then you could be a great community advocate!
 
-We can always use people who want to help with community advocacy! [[GettingStartedAdvocate]]
+We can always use people who want to help with community advocacy! [[Advocate Launchpad]]
 
 ### As a tester
 
@@ -33,7 +33,7 @@ If you:
 
 Then you could be a great tester!
 
-We can always use people who want to help out with testing! [[GettingStartedTester]]
+We can always use people who want to help out with testing! [[Tester Launchpad]]
 
 ### As a developer
 
@@ -47,7 +47,7 @@ If you:
 
 You could be a great developer!
 
-We can always use people who want to help out with testing! [[GettingStartedDeveloper]]
+We can always use people who want to help out with testing! [[Developer Launchpad]]
 
 ## Guides
 
