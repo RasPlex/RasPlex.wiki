@@ -1,4 +1,4 @@
-  * [Setting up a virtualized dev env](VagrantSetup) 
+  * [Setting up a virtualized dev env](Vagrant Setup) 
   * [Updating RasPlex without a full reflash](Update)
   * [Setting up GPIO IR Receiver](GPIO-IR)
   * [Setting up SD TV output](SD TV Output)
