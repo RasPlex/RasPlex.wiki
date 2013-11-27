@@ -60,7 +60,7 @@ The rest is a piece of cake:
 ```bash
 mkdir rasplex-dev 
 cd rasplex-dev
-vagrant box add rasplex http://files.vagrantup.com/lucid32.box # this will take quite a while, the image is 2GB
+vagrant box add rasplex https://dl.dropboxusercontent.com/u/12363834/rasplex-devenv.box # this will take quite a while, the image is 2GB
 vagrant init rasplex
 vagrant up 
 vagrant ssh # except on windows, without private key setup
