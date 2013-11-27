@@ -18,3 +18,15 @@ Once you have the image flashed, look for issues, or try to reproduce an existin
 + Network topology ( Server connected wired to router? RasPlex connected wired or wireless to router? Multiple subnets? Remote rasplex? )
 + Exactly what you were doing, or can do, to reproduce the issue (provide a list of steps). Verify this yourself at least twice before submitting. 
 + The [[How to report a bug]] information
+
+## Dos and don'ts of testing
+
+Do:
++ Test out the latest stuff, compare it against upstream Plex, XBMC, and other platforms like base OpenELEC, raspbmc, and Xbian
++ Report bugs as github issues against the [RasPlex repository](https://github.com/RasPlex/RasPlex)
++ Talk with developers to try to get these bugs fixed
+
+Don't:
+
++ Report issues on Facebook, forums, or other social channels - this causes a lot of noise on those channels, and makes it hard for the developers to find
++ Report duplicate issues, unless you aren't sure if it's a duplicate
