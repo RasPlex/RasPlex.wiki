@@ -17,6 +17,7 @@ If you:
 + Know how to use the interwebs
 + Have twitter, facebook, plex forum, tumblr, etc accounts
 + Want to help out
++ Decide to drop by our [IRC chat channel](http://chat.srvthe.net)
 
 Then you could be a great community advocate!
 
@@ -29,7 +30,7 @@ If you:
 + Are able to use an "ssh" shell
 + Know how to submit a good bug report
 + Want to play with the latest code
-+ Don't mind hanging out in our IRC chat channel
++ Don't mind hanging out in our [IRC chat channel](http://chat.srvthe.net)
 
 Then you could be a great tester!
 
@@ -43,7 +44,7 @@ If you:
 + Know how to debug
 + Know how to use Git, or are willing to learn
 + Are a good problem solver
-+ Don't mind hanging out in our IRC chat channel
++ Don't mind hanging out in our [IRC chat channel](http://chat.srvthe.net)
 
 You could be a great developer!
 
