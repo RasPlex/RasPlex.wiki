@@ -19,7 +19,36 @@ You'll need 3 things:
 
 To install Vagrant, download the appropriate package or installer from the downloads page, and install it using standard operating system procedures. On Windows and Mac OS X, the vagrant command should automatically be placed on your PATH. On other systems, you must add /opt/vagrant/bin to your PATH. You must also install virtualbox, which is the vagrant backend.
 
+### Special note for windows
+
 If you are on windows, you must also [install an ssh client](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html).
+
+Download Putty: http://www.chiark.greenend.org.uk/~sgtatham/putty/
+
+In putty, set up a new connection far vagrant.
+
+```
+HostName: 127.0.0.1
+Port: 2222
+```
+When you connect(Terminal Screen):
+
+```
+User: vagrant
+Passwd: vagrant
+```
+
+Before you try to connect, verify your VM using cmd.exe:
+
+```
+vagrant status
+```
+
+If it is down use:
+
+```
+vagrant up
+```
 
 Once you have all of the above, you're ready to setup the vagrant box.
 
