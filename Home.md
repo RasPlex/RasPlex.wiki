@@ -1,6 +1,5 @@
 Welcome to the rasplex wiki!
 
-[[foo/bar]]
 
 Are you looking for:
 + [[ Developer Information and resources? | Developer launchpad ]]
