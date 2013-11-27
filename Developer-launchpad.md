@@ -12,7 +12,7 @@ You have two choices for development environments. You can create your own, nati
 + Read more on [[Native Development Environment Setup]]
 + Read more on [[Virtual Development Environment Setup]]
 
-We describe [[Development-Environment-Setup]] how to setup the build and debug environment for rasplex.
+
 
 
 ## Advanced Topics
