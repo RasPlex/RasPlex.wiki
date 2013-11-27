@@ -60,10 +60,12 @@ The rest is a piece of cake:
 ```bash
 mkdir rasplex-dev 
 cd rasplex-dev
-vagrant box add rasplex https://dl.dropboxusercontent.com/u/12363834/rasplexdev-env.box # this will take quite a while, the image is 1.3GB
+vagrant box add rasplex http://sourceforge.net/projects/rasplex/files/vagrant/rasplexdev-env.box/download
 vagrant init rasplex
 vagrant up 
 vagrant ssh # except on windows, without private key setup
 ```
+
+(we also have a mirror at https://dl.dropboxusercontent.com/u/12363834/rasplexdev-env.box in case sourceforge doesn't work)
 
 You should now be in your vagrant box!
