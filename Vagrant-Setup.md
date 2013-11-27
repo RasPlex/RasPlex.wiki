@@ -12,10 +12,10 @@ It wouldn't be a bad idea to review the [Vagrant documentation](http://docs.vagr
 
 ## How do I use it?
 
-You'll need 3 things:
-+ Install [Vagrant](http://downloads.vagrantup.com/) for your platform
-+ Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads) for your platform
-+ The RasPlex vagrant box, provided from dropbox below.
+You'll need 2 things:
++ Install the latest version of [Vagrant](http://downloads.vagrantup.com/) for your platform
++ Install the latest version of [Virtualbox](https://www.virtualbox.org/wiki/Downloads) for your platform
++ A RasPlex Vagrantfile (details below)
 
 To install Vagrant, download the appropriate package or installer from the downloads page, and install it using standard operating system procedures. On Windows and Mac OS X, the vagrant command should automatically be placed on your PATH. On other systems, you must add /opt/vagrant/bin to your PATH. You must also install virtualbox, which is the vagrant backend.
 
