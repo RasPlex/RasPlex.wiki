@@ -14,6 +14,6 @@ As a community advocate, you can represent RasPlex on these channels.
 
 ### XBMC Users
 
-Please, please, please do not antagonize XBMC users. The Plex project lovingly calls them [elbonians](http://en.wikipedia.org/wiki/Dilbert#Elbonia), as a reference to the Dilbert country "elbonia", where everyone works with mud. This is a joke about how compared to Plex, XBMC is mud. Most Plex users and developers came from an XBMC background, and RasPlex itself is based on XBMC. Dale (RasPlex creator and lead dev) loves XBMC, and still uses it for certain purposes. XBMC is a great project, and we love love love it!
+Please, please, please do not antagonize XBMC users. Many Plex developers lovingly call them [elbonians](http://en.wikipedia.org/wiki/Dilbert#Elbonia), as a reference to the Dilbert country "elbonia", where everyone works with mud. This is a joke about how compared to Plex, XBMC is mud. Most Plex users and developers came from an XBMC background, and RasPlex itself is based on XBMC. Dale (RasPlex creator and lead dev) loves XBMC, and still uses it for certain purposes. XBMC is a great project, and we love love love it!
 
 Whenever possible, avoid "Plex vs XBMC" discussions, as you probably won't be able to win them over. If you do find yourself in one, try to point out that "plex is for folks that want a nice client/server setup, and XBMC is for folks who want a powerful, all-in-one DIY framework". Always remember, Plex is build on top of XBMC, so insulting XBMC is insulting Plex.
