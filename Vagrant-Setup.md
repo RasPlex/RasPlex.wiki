@@ -71,3 +71,7 @@ vagrant ssh # except on windows, without private key setup
 Please note that the vagrant box is 1.3 GB, so it will take about 30 minutes to download on a 1MB/s connection. We're working on making the image smaller...
 
 You should now be in your vagrant box!
+
+## Creating a Vagrant Box (advanced)
+
+If you'd like to create your own vagrant box to distribute, follow the guide to [[Creating a RasPlex Vagrant Box]]
