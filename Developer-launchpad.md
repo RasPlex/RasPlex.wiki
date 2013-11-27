@@ -13,11 +13,23 @@ You have two choices for development environments. You can create your own, nati
 + Read more on [[Virtual Development Environment Setup]]
 
 
-## Development Architecture
+### Development Architecture
 
 RasPlex uses OpenELEC primarily for it's amazing cross compiler toolchain, but also for the packages that they provide that are required by XBMC. RasPlex is made up of two main components - OpenELEC, which provides the linux operating system that runs the other component - Plex Home Theater (PHT). PHT is build on the latest XBMC code, which is why it is possible to easily get it to run on the Raspberry Pi.
 
 Since Raspberry Pis use an arm ISA, it is necessary to use a cross compiler to generate the executables from a standard desktop computer, running x86_64 or x86 ISA's. When you run a build from OpenELEC for the first time (or on a new version of openelec) the first thing it does is use the local system's compiler to create a cross compiler. The cross compiler will build the binaries that can run on the raspberry pi. The final product is then put on a squashfs system by OpenELEC (we are hoping to change this since its read only), and then converted into block-device image file. This can then be written directly to an SD card, bootable by the Raspberry Pi
+
+### Getting help and contributing back
+
+For help, please connect to the irc server at irc.srvthe.net port 9999 using SSL, and join channel #plex, or use the [web client](http://chat.srvthe.net). You can also email Dale directly at dale.hamel@srvthe.net
+
+You will need a github account - create one now!
+
+Once you've proven yourself as a dev, you will be added to the "rasplex developers" group, and will be able to work directly off our repos. Until then, you will need to fork our repos and generate pull requests with your changes.
+
+If you have trouble using git, we are happy to teach you :)
+
+If you are looking for work to do, check out our issues page. The best way to co-ordinate is in the chat room.
 
 ## Advanced Topics
 
