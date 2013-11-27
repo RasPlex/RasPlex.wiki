@@ -1,6 +1,6 @@
 ## Getting Started
 
-We'll use an existing box as an example, but you could use any [vagrant box](http://www.vagrantbox.es/) as a starting point, adjusting the clean.sh script as necessary.
+We'll use an existing box as an example, but you could use any [vagrant box](http://www.vagrantbox.es/) as a starting point, adjusting the clean.sh script as necessary. You could theoretically also use packer and something like [this guy](https://bitbucket.org/ariya/packer-vagrant-linux/src) did to build from source.
 
 We'll do a few things:
 + Set up the development toolchain
