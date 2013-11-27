@@ -1,4 +1,3 @@
-
 ### As a community advocate
 
 If you:
@@ -32,6 +31,7 @@ If you:
 + Have some knowledge of programming
 + Know how to debug
 + Know how to use Git, or are willing to learn
++ You want to be a part of a project used by thousands of people every day
 + Are a good problem solver
 + Don't mind hanging out in our [IRC chat channel](http://chat.srvthe.net)
 
