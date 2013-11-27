@@ -18,4 +18,4 @@ We describe [[Development-Environment-Setup]] how to setup the build and debug e
 
 ## FAQ 
 
-Read more at [[Development FAQ]]
+Read more at [[Developer FAQ]]
