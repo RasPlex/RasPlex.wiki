@@ -60,14 +60,12 @@ Then, make a directory called "rasplex" and change into it (mkdir, cd or chdir),
 The rest is a piece of cake, from the directory with Vagrantfile in it at the command line (cmd on windows, terminal on osx or linux), run:
 
 ```bash
-vagrant up 
-vagrant ssh # except on windows, without private key setup, see above.
+vagrant up # will automatically download and setup the image
+vagrant ssh # gets you in, except on windows, without private key setup, see above for details /setup.
 ```
 
-(we also have a mirror at https://dl.dropboxusercontent.com/u/12363834/rasplexdev-env.box in case sourceforge doesn't work)
 
-
-**Please note** that the vagrant box is 670MB, so the download may take a while depending on your connection speed.
+**Please note** that the vagrant box is 300MB, so the download may take a while depending on your connection speed.
 
 You should now be in your vagrant box!
 
