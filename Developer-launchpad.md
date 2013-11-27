@@ -21,6 +21,21 @@ RasPlex uses OpenELEC primarily for it's amazing cross compiler toolchain, but a
 
 Since Raspberry Pis use an arm ISA, it is necessary to use a cross compiler to generate the executables from a standard desktop computer, running x86_64 or x86 ISA's. When you run a build from OpenELEC for the first time (or on a new version of openelec) the first thing it does is use the local system's compiler to create a cross compiler. The cross compiler will build the binaries that can run on the raspberry pi. The final product is then put on a squashfs system by OpenELEC (we are hoping to change this since its read only), and then converted into block-device image file. This can then be written directly to an SD card, bootable by the Raspberry Pi
 
+### Development workflow
+
+Typically, OpenELEC fetches archives from a central location for every package. This is very time and bandwidth consuming if done over and over for plex-home-theater, so we have worked around it. 
+
+Basically, the local plex-home-theater will checkout a copy of a specified tag (coming soon: support for any git ref, not just tags) to build.rasplex-RPi.arm.3.Y.Z/plexht-RP-X.X.X, and build this. Once the build has completed for the first time, you can go to this directory and make your own changes for testing, then rerun the build manually by simply running "make". This allows for more rapid deployment, without having to wait for the whole cmake build. When you're done, simply run "./sync-repo", which will synchronize your changes back to the local plex-home-theater repo.
+
+The usage looks like this, from the root of the OpenELEC.tv repo:
++ ./dobuild.sh -v X.X.X -t
++ (wait for build to complete)
++ cd build.rasplex-RPi.arm.3.Y.Z/plexht-RP-X.X.X
++ (make any changes you want, then run "make", do some testing, repeat)
++ run ./sync-repo when you're done
++ cd ../../plex-home-theater
++ Review and commit your changes
+
 ### Getting help and contributing back
 
 For help, please connect to the irc server at irc.srvthe.net port 9999 using SSL, and join channel #plex, or use the [web client](http://chat.srvthe.net). You can also email Dale directly at dale.hamel@srvthe.net
