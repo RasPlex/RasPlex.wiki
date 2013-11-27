@@ -49,7 +49,7 @@ You could be a great developer!
 
 We can always use people who want to help out with testing! [[Developer Launchpad]]
 
-## Guides
+## Guides and Walkthroughs
 
 Step-by-step walkthroughs can be found at [[Guides]]
 
