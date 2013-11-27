@@ -55,19 +55,17 @@ vagrant up
 
 Open up a terminal (command prompt on windows), and verify that vagrant is on the path by typing "vagrant -v". You should see output like "Vagrant 1.3.5".
 
-The rest is a piece of cake:
+Then, make a directory called "rasplex" and change into it (mkdir, cd or chdir), and download the [Vagrantfile](http://sourceforge.net/projects/rasplex/files/vagrant/base-devenv/Vagrantfile/download) into it (or choose another Vagrantfile from one of the folders on [sourceforge](https://sourceforge.net/projects/rasplex/files/vagrant/), if any).
+
+The rest is a piece of cake, from the directory with Vagrantfile in it at the command line (cmd on windows, terminal on osx or linux), run:
 
 ```bash
-mkdir rasplex-dev 
-cd rasplex-dev
-vagrant box add rasplex http://sourceforge.net/projects/rasplex/files/vagrant/rasplexdev-env.box/download
-vagrant init rasplex
 vagrant up 
-vagrant ssh # except on windows, without private key setup
+vagrant ssh # except on windows, without private key setup, see above.
 ```
 
 (we also have a mirror at https://dl.dropboxusercontent.com/u/12363834/rasplexdev-env.box in case sourceforge doesn't work)
-(We'll be adding more images at https://sourceforge.net/projects/rasplex/files/vagrant/ once we have a couple of others)
+
 
 **Please note** that the vagrant box is 670MB, so the download may take a while depending on your connection speed.
 
