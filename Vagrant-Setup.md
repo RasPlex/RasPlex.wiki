@@ -77,12 +77,23 @@ If you'd like to create your own vagrant box to distribute, follow the guide to 
 
 Q: How do I get files into and out of my vagrant box?
 ```
-A: Vagrant Makes this easy by automatically mounting the folder that you put your Vagrantfile in to /vagrant inside the virtual machine. Just copy files from the host to the vagrant folder to send them to the machine, or from the virtual machine to this /vagrant folder to share them with the host.
+A: Vagrant Makes this easy by automatically mounting the folder that you
+put your Vagrantfile in to /vagrant inside the virtual machine. 
+Just copy files from the host to the vagrant folder to send them to the machine, 
+or from the virtual machine to this /vagrant folder to share them with the host.
 
 ls /vagrant
 ```
 
 Q: Why vagrant and not just Virtualbox or VM Ware?
 ```
-A: Vagrant is a nice, easy wrapper for Virtuabox or VMWare, and enables us to simply share these Vagrant files and run vagrant up - this reduces the barrier to entry even further by abstracting out the hard parts
+A: Vagrant is a nice, easy wrapper for Virtuabox or VMWare, 
+and enables us to simply share these Vagrant files and run vagrant up 
+this reduces the barrier to entry even further by abstracting out the hard parts
 ```
+
+Q: I put my computer to sleep and now vagrant is acting WEIRD - what gives?
+```
+A: This is a problem with virtualbox. Just reboot it with
+
+vagrant reload
