@@ -17,4 +17,25 @@ You'll need 3 things:
 + Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads) for your platform
 + Choose a vagrant box (probably the latest) from our sourceforge page (don't grab it yet).
 
+To install Vagrant, download the appropriate package or installer from the downloads page, and install it using standard operating system procedures. On Windows and Mac OS X, the vagrant command should automatically be placed on your PATH. On other systems, you must add /opt/vagrant/bin to your PATH. You must also install virtualbox, which is the vagrant backend.
+
+If you are on windows, you must also [install an ssh client](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html).
+
 Once you have all of the above, you're ready to setup the vagrant box.
+
+## Setting up the vagrant box
+
+Open up a terminal (command prompt on windows), and verify that vagrant is on the path by typing "vagrant -v". You should see output like "Vagrant 1.3.5".
+
+The rest is a piece of cake:
+
+```bash
+mkdir rasplex-dev 
+cd rasplex-dev
+vagrant box add rasplex http://files.vagrantup.com/lucid32.box
+vagrant init rasplex
+vagrant up 
+vagrant ssh
+```
+
+You should now be in your vagrant box!
