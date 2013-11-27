@@ -40,8 +40,9 @@ sync
 From outside the VM run:
 
 ```bash
-cp Vagrantfile Vagrantfile.pkg
-vagrant package --vagrantfile Vagrantfile.pkg 
+vagrant package 
 du -hs package.box # this should be pretty small
 ```
+
+Then just upload the box to sourceforge, in it's own directory under "vagrant".
 
