@@ -20,7 +20,7 @@ Creating files and deleting them causes entropy on the filesystem, we'll use thi
 #This script is to shrink the image size as much as possible
 # script must be run as root
 
-rm -rf /home/vagrant/OpenELEC.tv/*
+rm -rf /home/vagrant/OpenELEC.tv
 [ -d /home/vagrant/.ccache-openelec ] && rm -rf /home/vagrant/.ccache-openelec
 
 apt-get -y autoremove
