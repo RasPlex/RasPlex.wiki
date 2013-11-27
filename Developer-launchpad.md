@@ -32,7 +32,7 @@ The usage looks like this, from the root of the OpenELEC.tv repo:
 + (wait for build to complete)
 + cd build.rasplex-RPi.arm.3.Y.Z/plexht-RP-X.X.X
 + (make any changes you want, then run "make", do some testing, repeat)
-+ run ./sync-repo when you're done
++ run ./sync-repo when you're done (takes ~20-30 seconds)
 + cd ../../plex-home-theater
 + Review and commit your changes
 
