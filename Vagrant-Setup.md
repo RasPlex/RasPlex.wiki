@@ -15,6 +15,7 @@ It wouldn't be a bad idea to review the [Vagrant documentation](http://docs.vagr
 You'll need 3 things:
 + Install [Vagrant](http://downloads.vagrantup.com/) for your platform
 + Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads) for your platform
++ The RasPlex vagrant box, provided from dropbox below.
 
 To install Vagrant, download the appropriate package or installer from the downloads page, and install it using standard operating system procedures. On Windows and Mac OS X, the vagrant command should automatically be placed on your PATH. On other systems, you must add /opt/vagrant/bin to your PATH. You must also install virtualbox, which is the vagrant backend.
 
@@ -37,7 +38,7 @@ User: vagrant
 Passwd: vagrant
 ```
 
-Before you try to connect, verify your VM using cmd.exe:
+Before you try to connect (after you have your box setup), verify your VM using cmd.exe:
 
 ```
 vagrant status
@@ -49,7 +50,6 @@ If it is down use:
 vagrant up
 ```
 
-Once you have all of the above, you're ready to setup the vagrant box.
 
 ## Setting up the vagrant box
 
