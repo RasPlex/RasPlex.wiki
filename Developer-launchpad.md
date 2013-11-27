@@ -36,6 +36,10 @@ The usage looks like this, from the root of the OpenELEC.tv repo:
 + cd ../../plex-home-theater
 + Review and commit your changes
 
+### Issue management
+
+Please file issues against [the rasplex meta repo](https://github.com/RasPlex/RasPlex/issues?labels=bug&state=open), and pull issues from here for service.
+
 ### Getting help and contributing back
 
 For help, please connect to the irc server at irc.srvthe.net port 9999 using SSL, and join channel #plex, or use the [web client](http://chat.srvthe.net). You can also email Dale directly at dale.hamel@srvthe.net
