@@ -21,7 +21,7 @@ To install Vagrant, download the appropriate package or installer from the downl
 
 ### Special note for windows
 
-If you are on windows, you must also [install an ssh client](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html).
+If you are on windows, you must also [install an ssh client](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html). You can get "vagrant ssh" working by following the instructions from [stackoverflow](http://stackoverflow.com/questions/9885108/ssh-to-vagrant-box-in-windows)
 
 Download Putty: http://www.chiark.greenend.org.uk/~sgtatham/putty/
 
