@@ -1,14 +1,14 @@
 Introduction
 ------------
 
-This part explains how to setup a development environement for Rasplex on the Raspberry Pi.
+This part explains how to setup a development environment for Rasplex on the Raspberry Pi.
 
-This development environement is made of two main parts :
+This development environment is made of two main parts :
 
-* One cross compile environement running in a debian virtual machine.
+* One cross compile environment running in a debian virtual machine.
 * One Raspberry Pi OpenELEC image including RasPlex binaries.
 
-In order to achieve proper building speed, binaries are compiled inside the cross compiling envrionement. 
+In order to achieve proper building speed, binaries are compiled inside the cross compiling envrionment. 
 Once the build succeeds, they are copied over to the Pi for debugging.
 
 We will describe below how to set up each one of these parts.
