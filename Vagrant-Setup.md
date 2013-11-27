@@ -81,3 +81,8 @@ A: Vagrant Makes this easy by automatically mounting the folder that you put you
 
 ls /vagrant
 ```
+
+Q: Why vagrant and not just Virtualbox or VM Ware?
+```
+A: Vagrant is a nice, easy wrapper for Virtuabox or VMWare, and enables us to simply share these Vagrant files and run vagrant up - this reduces the barrier to entry even further by abstracting out the hard parts
+```
