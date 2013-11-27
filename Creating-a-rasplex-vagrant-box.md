@@ -18,8 +18,10 @@ Creating files and deleting them causes entropy on the filesystem, we'll use thi
 ```bash
 #!/bin/bash -xe
 #This script is to shrink the image size as much as possible
+# script must be run as root
 
 rm -rf /home/vagrant/OpenELEC.tv/*
+[ -d /home/vagrant/.ccache-openelec ] && rm -rf /home/vagrant/.ccache-openelec
 
 apt-get -y autoremove
 apt-get clean
@@ -38,7 +40,8 @@ sync
 From outside the VM run:
 
 ```bash
-vagrant package
-du -hs package.box
+cp Vagrantfile Vagrantfile.pkg
+vagrant package --vagrantfile Vagrantfile.pkg 
+du -hs package.box # this should be pretty small
 ```
 
