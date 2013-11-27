@@ -67,6 +67,7 @@ vagrant ssh # except on windows, without private key setup
 ```
 
 (we also have a mirror at https://dl.dropboxusercontent.com/u/12363834/rasplexdev-env.box in case sourceforge doesn't work)
+(We'll be adding more images at https://sourceforge.net/projects/rasplex/files/vagrant/ once we have a couple of others)
 
 Please note that the vagrant box is 1.3 GB, so it will take about 30 minutes to download on a 1MB/s connection. We're working on making the image smaller...
 
