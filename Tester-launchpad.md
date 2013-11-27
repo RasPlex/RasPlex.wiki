@@ -17,3 +17,4 @@ Once you have the image flashed, look for issues, or try to reproduce an existin
 + RasPlex version
 + Network topology ( Server connected wired to router? RasPlex connected wired or wireless to router? Multiple subnets? Remote rasplex? )
 + Exactly what you were doing, or can do, to reproduce the issue (provide a list of steps). Verify this yourself at least twice before submitting. 
++ The [[How to report a bug]] information
