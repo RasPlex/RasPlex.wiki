@@ -64,7 +64,7 @@ cd rasplex-dev
 vagrant box add rasplex http://files.vagrantup.com/lucid32.box
 vagrant init rasplex
 vagrant up 
-vagrant ssh
+vagrant ssh # except on windows, without private key setup
 ```
 
 You should now be in your vagrant box!
