@@ -1,0 +1,29 @@
+## Motivation
+
+If you already have a Linux box, setting up a native development environment will be substantially more performant than a virtual box. This is more for technically savvy devs, who are familiar enough with linux to set things up.
+
+## Setup
+
+Since there are too many flavours of linux to cover here, we'll assume you know how to use your distro's package manager, and leave it at that.
+
+First things first, you'll need git. While you're at it, make a github account if you don't already have one.
+
+Clone our [fork of openelec](https://github.com/RasPlex/OpenELEC.tv), and checkout the "rasplex-dev" branch (unless someone in chat tells you to use a different branch).
+
+From there, run "dobuild" as so:
+
+```bash
+./dobuild.sh -v X.X.X -t
+```
+
+X.X.X corresponds to some tag, probably the latest release (RP-X.X.X as show by git tag -l).
+
+This will automatically clone plex-home-theater, and checkout RP-X.X.X, then it will start the normal OpenELEC build. OpenELEC will look for things it needs on the path, and if it doesn't find them it will complain, but tell you what it needs. Follow your distro's documentation to get all the needed dependencies. Usually, java is the most painful thing to install, but openjdk will do just fine.
+
+After about 4-6 hours, depending on how beefy your hardware is, you'll have an image file sitting in the 'tmp' folder of your openelec.tv repo. You can dd this to an sd card (say, /dev/sdh) with:
+
+```bash
+dd if=tmp/rasplex-X.X.X.img of=/dev/sdh bs=1MB
+```
+
+You can then pop the SD card into your Pi, and away you go!
