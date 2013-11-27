@@ -62,8 +62,8 @@ The rest is a piece of cake, from the directory with Vagrantfile in it at the co
 ```bash
 vagrant up # will automatically download and setup the image
 vagrant ssh # gets you in, except on windows, without private key setup, see above for details /setup.
+./setup.sh # inside the image, clones OpenELEC repo.
 ```
-
 
 **Please note** that the vagrant box is 300MB, so the download may take a while depending on your connection speed.
 
