@@ -1,6 +1,6 @@
 ## Why Virtual?
 
-Providing a virtual development environment lowers the barrier to entry. Since we require a linux based environment, this allows OS X and Windows users to run builds without a native linux solution.
+Providing a virtual development environment lowers the barrier to entry. Since we require a linux based environment, this allows OS X and Windows users to run builds without a native linux solution. Basically, you just install vagrant, grab our vagrant file, run "vagrant up", and if you are on windows setup SSH - then you're good to go!
 
 If you already have a native linux installation, the performance will be much better in than.
 
