@@ -2,11 +2,6 @@
 
 Thanks for choosing to help with RasPlex - we'll have you up and running in no time.
 
-## About
-
-There is a lot of confusion about what RasPlex is. Put simply, RasPlex is [PlexHT](http://www.plexapp.com/desktop/) for the [raspberry pi](http://www.raspberrypi.org/). RasPlex is **community run** by volunteers (though we do accept [donations](http://srvthe.net/), and is **not** officially affiliated with Plex Inc, though we do have a close and fruitful relationship with the official Plex devs. To re-iterate, RasPlex is a port of the PlexHT **client** to Raspberry pi, not the [Plex Media Server](http://www.plexapp.com/getplex/).
-
-Read more at our [homepage](http://rasplex.com)
 
 
 ## New Developer Bootcamp
