@@ -5,6 +5,7 @@ Are you looking for:
 + [[ Developer Information and resources? | Developer launchpad ]]
 + [[ Information on how to help as a tester? | Tester launchpad ]]
 + [[ Information on how anyone can help out ?| Advocate Launchpad ]]
++ [[ User support, guides, FAQs, and documentation | User Launchpad ]]
 
 
 ## About
