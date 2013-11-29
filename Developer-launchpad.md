@@ -35,10 +35,16 @@ After the first build is complete, you can simply rebuild the target (plexht), b
 
 Project admins also have the option to deploy builds to sourceforge using dobuild.sh via their ssh credentials.
 
+So, to run a full build, do something like:
 
-### Development workflow
+```bash
+./dobuild.sh -v X.X.X -f
+```
 
-Typically, OpenELEC fetches archives from a central location for every package. This is very time and bandwidth consuming if done over and over for plex-home-theater, so we have worked around it. 
+
+### EzChair® Build process
+
+Typically, OpenELEC fetches archives from a central location for every package. This is very time and bandwidth consuming if done over and over for plex-home-theater, so we have worked around it. When debugging minor changes, you don't want to have to constantly rebuild the whole project either - you want to take advantage of cached object files.
 
 Basically, the local plex-home-theater will checkout a copy of a specified tag (coming soon: support for any git ref, not just tags) to build.rasplex-RPi.arm.3.Y.Z/plexht-RP-X.X.X, and build this. Once the build has completed for the first time, you can go to this directory and make your own changes for testing, then rerun the build manually by simply running "make". This allows for more rapid deployment, without having to wait for the whole cmake build. When you're done, simply run "./sync-repo", which will synchronize your changes back to the local plex-home-theater repo.
 
