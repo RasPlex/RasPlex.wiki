@@ -27,35 +27,32 @@ So there are two main repos with rasplex:
 
 ### Running A Build
 
-Builds are wrapped by our "dobuild.sh" script, that automates a few things and then wraps the normal "make" command. The output of a successful build will eventually be a .img file that you can flash to your raspberry pi.
+Builds are wrapped by our "buildman" script, that automates a few things and then wraps the normal "make" command. The output of a successful build will eventually be a .img file that you can flash to your raspberry pi.
 
 The first time you run a build, OpenELEC will build itself, package by package, then build the target (in this case, plexht), and all of its dependencies. It will build any build-time dependencies first, then the target, then any remaining dependencies. Before any build time dependencies are built, the toolchain itself is built. OpenELEC won't rebuild any packages that it doesn't have to - if it has already got an up-to-date version of a package, it will just skip building it. The exception to this is when changing OpenELEC versions - the entire system must be rebuilt. Running a full rebuild typically takes several hours.
 
-After the first build is complete, you can simply rebuild the target (plexht), by using the "-f" flag to dobuild.sh. Rebuilding the target will take only a few minutes. If you are doing incremental tests, you shouldn't bother using dobuild - you can make changes directly in the build directory, then sync them back with the "sync-repo" script in the build directory.
+After the first build is complete, you can simply rebuild the target (plexht), by using the "-f" flag to buildman. Rebuilding the target will take only a few minutes. If you are doing incremental tests, you shouldn't bother using buildman - you can make changes directly in the build directory, then sync them back with the "sync-repo" script in the build directory. Even better in this case would be to use buildman's "--wip" option, to link your plex-home-theater repo to the actual build repo, this will keep track of your changes.
 
-Project admins also have the option to deploy builds to sourceforge using dobuild.sh via their ssh credentials.
+Project admins also have the option to deploy builds to sourceforge using buildman via their ssh credentials.
 
-So, to run a full build, do something like:
+To see what buildman can do for you, run:
 
 ```bash
-./dobuild.sh -v X.X.X -f
+./buildman -h
 ```
 
 
-### EzChair® Build process
+### EzChair® Build process for PlexHT
 
-Typically, OpenELEC fetches archives from a central location for every package. This is very time and bandwidth consuming if done over and over for plex-home-theater, so we have worked around it. When debugging minor changes, you don't want to have to constantly rebuild the whole project either - you want to take advantage of cached object files.
-
-Basically, the local plex-home-theater will checkout a copy of a specified tag (coming soon: support for any git ref, not just tags) to build.rasplex-RPi.arm.3.Y.Z/plexht-RP-X.X.X, and build this. Once the build has completed for the first time, you can go to this directory and make your own changes for testing, then rerun the build manually by simply running "make". This allows for more rapid deployment, without having to wait for the whole cmake build. When you're done, simply run "./sync-repo", which will synchronize your changes back to the local plex-home-theater repo.
+Typically, OpenELEC fetches archives from a central location for every package. This is very time and bandwidth consuming if done over and over for plex-home-theater, so we have worked around it. When debugging minor changes, you don't want to have to constantly rebuild the whole project either - you want to take advantage of cached object files. Our "--wip" builds enable this very easily. 
 
 The usage looks like this, from the root of the OpenELEC.tv repo:
-+ ./dobuild.sh -v X.X.X -t
++ ./buildman --wip -r -f # forces a new wip build
 + (wait for build to complete)
-+ cd build.rasplex-RPi.arm.3.Y.Z/plexht-RP-X.X.X
++ cd build.rasplex-RPi.arm.3.Y.Z/plexht-wip
 + (make any changes you want, then run "make", do some testing, repeat)
-+ run ./sync-repo when you're done (takes ~20-30 seconds)
-+ cd ../../plex-home-theater
 + Review and commit your changes
++ Push your changes for PR with something like "git push origin HEAD:my-awesome-changes", then go to github and submit the branch for PR against rasplex-dev 
 
 ### Issue management
 
@@ -68,6 +65,8 @@ For help, please connect to the irc server at irc.srvthe.net port 9999 using SSL
 You will need a github account - create one now!
 
 Once you've proven yourself as a dev, you will be added to the "rasplex developers" group, and will be able to work directly off our repos. Until then, you will need to fork our repos and generate pull requests with your changes.
+
+Pull requests are done against our "rasplex-dev" branch.
 
 If you have trouble using git, we are happy to teach you :)
 
