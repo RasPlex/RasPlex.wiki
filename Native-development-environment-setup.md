@@ -16,9 +16,9 @@ From there, run "dobuild" as so:
 ./buildman -h
 ```
 
-X.X.X corresponds to some tag, probably the latest release (RP-X.X.X as show by git tag -l).
 
-This will automatically clone plex-home-theater, and checkout RP-X.X.X, then it will start the normal OpenELEC build. OpenELEC will look for things it needs on the path, and if it doesn't find them it will complain, but tell you what it needs. Follow your distro's documentation to get all the needed dependencies. Usually, java is the most painful thing to install, but openjdk will do just fine.
+
+This will automatically clone plex-home-theater, then it will start the normal OpenELEC build. OpenELEC will look for things it needs on the path, and if it doesn't find them it will complain, but tell you what it needs. Follow your distro's documentation to get all the needed dependencies. Usually, java is the most painful thing to install, but openjdk will do just fine.
 
 After about 4-6 hours, depending on how beefy your hardware is, you'll have an image file sitting in the 'tmp' folder of your openelec.tv repo. You can dd this to an sd card (say, /dev/sdh) with:
 
