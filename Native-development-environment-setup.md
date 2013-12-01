@@ -13,7 +13,7 @@ Clone our [fork of openelec](https://github.com/RasPlex/OpenELEC.tv), and checko
 From there, run "dobuild" as so:
 
 ```bash
-./dobuild.sh -v X.X.X -t
+./buildman -h
 ```
 
 X.X.X corresponds to some tag, probably the latest release (RP-X.X.X as show by git tag -l).
