@@ -8,3 +8,5 @@ The installer has been forked by the Xbian project as the [xbian universal insta
 
 The installers are built in Qt, and include code from Win32diskimager. They parse data from Sourceforge, and figure out how to download the file directly. They then un-gzip the file (in memory), and write it to an SD card, selected by the user.
 
+![Installer GUI](http://i.imgur.com/KLdR5kX.png)
+
