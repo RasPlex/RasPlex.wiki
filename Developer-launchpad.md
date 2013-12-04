@@ -54,6 +54,8 @@ The usage looks like this, from the root of the OpenELEC.tv repo:
 + Review and commit your changes
 + Push your changes for PR with something like "git push origin HEAD:my-awesome-changes", then go to github and submit the branch for PR against rasplex-dev 
 
+![JUST SHIP IT](http://media.tumblr.com/65a941021547ad5284b970a6a299f08f/tumblr_inline_mw6ouyNQFQ1r3hlrl.gif)
+
 ### Issue management
 
 Please file issues against [the rasplex meta repo](https://github.com/RasPlex/RasPlex/issues?labels=bug&state=open), and pull issues from here for service.
