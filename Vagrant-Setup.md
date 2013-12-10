@@ -69,6 +69,27 @@ vagrant ssh # gets you in, except on windows, without private key setup, see abo
 
 You should now be in your vagrant box!
 
+## Tuning the vagrant box
+
+By default, the vagrant image will not use many resources, so you will probably want to let it have more of your host system resources to speed up the build.
+
+Edit the Vagrant file to your needs:
+
+```ruby
+  config.vm.customize ["modifyvm", :id, "--memory", "4096"]   #How much host memory in MB can it use?
+  config.vm.customize ["modifyvm", :id, "--cpus", "2"]  # How many host CPU cores can it use?
+  config.vm.customize ["modifyvm", :id, "--ioapic", "on"] # needed for multiple CPUs
+```
+
+Then restart the vm and verify that your settings were applied
+
+```bash
+vagrant reload # or alternatively, vagrant halt followed by vagrant up
+vagrant ssh
+nproc # how many cores were recognized? Should match --cpus above
+free -m # how much free memory was detected? Should be close to --memory above
+```
+
 ## Creating a Vagrant Box (advanced)
 
 If you'd like to create your own vagrant box to distribute, follow the guide to [[Creating a RasPlex Vagrant Box]]
