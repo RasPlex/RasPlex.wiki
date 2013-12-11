@@ -23,6 +23,7 @@ Report problems with the installer against [the installer directly](https://gith
 
 + Size of Raspberry Pi (256, 512)
 + Type of SD card (SDHC class 10?)
++ Internet connection type (Ethernet or Wifi)
 + **Version of RasPlex** (if not the latest, please see if the problem exists on latest first)
 + Log files
 + How did you install rasplex? (gui installer, win32 disk imager, what platform OSX/Win/Linux?)
