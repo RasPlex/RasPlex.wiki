@@ -10,7 +10,7 @@ Report general RasPlex bugs against the [rasplex meta repository](https://github
 
 Report problems with the installer against [the installer directly](https://github.com/RasPlex/rasplex-installer/issues).
 
-## Hardware and Version info
+## Details to include
 
 ### Required
 
