@@ -1,14 +1,20 @@
+
 The more information you give us, the more likely we are to be able to solve the problem. 
 
 Vague issues create a lot of noise and will be filtered if they are not clarified.
 
 Log files are most likely to give us what we need to debug the problem.
 
-Before you report an issue, you **must** search for similar issues. If there is one, add more detail to it. If there isn't, then you can make a new one.
-
 Report general RasPlex bugs against the [rasplex meta repository](https://github.com/RasPlex/RasPlex/issues) (this repo, there is a link to the issues page on the right ---->)
 
 Report problems with the installer against [the installer directly](https://github.com/RasPlex/rasplex-installer/issues).
+
+## Before you report a new issue
+
+1. Make sure the issue is consistent - it has happened more than once, or it is something constant under some circumstance.
+2. Go to the [forums](https://forums.plexapp.com/index.php/forum/126-rasplex/) or [chatroom](http://chat.srvthe.net/) to try to see if this is a known issue, and get some front line help. Most problems can be solved before an issue is ever generated.
+3. You **must** search for similar issues that have already been filed. If there is one, add more detail to it. If there isn't, then you can make a new one.
+
 
 ## Details to include
 
