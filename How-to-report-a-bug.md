@@ -4,6 +4,8 @@ Vague issues create a lot of noise and will be filtered if they are not clarifie
 
 Log files are most likely to give us what we need to debug the problem.
 
+Report bugs against the [rasplex meta repository](https://github.com/RasPlex/RasPlex/issues) (this repo, there is a link to the issues page on the right ---->)
+
 ## Hardware and Version info
 
 ### Required
@@ -54,4 +56,3 @@ tail -n 40 /storage/.plexht/temp/plexhometheater.old.log # give us the last 40 l
 ```
 
 Include the pastebin URLs in your bug report.
-
