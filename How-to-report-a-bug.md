@@ -34,6 +34,7 @@ Report problems with the installer against [the installer directly](https://gith
 + Version of Plex Server
 + Type of plex server (NaS? Remote? Local?)
 + Power supply type and power rating ( amperage?)
++ Comment on system load, cpu usage, and free memory (ssh in and run 'top' and 'free -m')
 
 ### Super awesome
 
