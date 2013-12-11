@@ -4,6 +4,8 @@ Vague issues create a lot of noise and will be filtered if they are not clarifie
 
 Log files are most likely to give us what we need to debug the problem.
 
+Before you report an issue, you **must** search for similar issues. If there is one, add more detail to it. If there isn't, then you can make a new one.
+
 Report bugs against the [rasplex meta repository](https://github.com/RasPlex/RasPlex/issues) (this repo, there is a link to the issues page on the right ---->)
 
 ## Hardware and Version info
