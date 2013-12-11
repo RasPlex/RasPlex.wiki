@@ -25,6 +25,7 @@ Report problems with the installer against [the installer directly](https://gith
 + Type of SD card (SDHC class 10?)
 + **Version of RasPlex** (if not the latest, please see if the problem exists on latest first)
 + Log files
++ How did you install rasplex? (gui installer, win32 disk imager, what platform OSX/Win/Linux?)
 + Best description you can give of the problem
 + Steps to reproduce (what were you doing when it happened? Can you make it happen again?)
 
