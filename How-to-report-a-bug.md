@@ -47,7 +47,7 @@ Find the IP of rasplex from your router, or by going into "RasPlex Settings, con
 
 SSH in to RasPlex (if you are on windows you will have to download [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) using username "plexuser" password "rasplex", and get us the following file:
 
-/storage/.plexht/temp/plexhometheater.log
+/storage/.plexht/temp/plexhometheater.old.log (the log file from the previous run rotates from "plexhometheater.log" to this after plex restarts from crash or reboot. If debugging a running plex, use "plexhometheater.log")
 
 
 Put the contents in pastebin, either using a pastebin script or copying the output of "cat" from the buffer.
