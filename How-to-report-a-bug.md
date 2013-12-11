@@ -6,7 +6,9 @@ Log files are most likely to give us what we need to debug the problem.
 
 Before you report an issue, you **must** search for similar issues. If there is one, add more detail to it. If there isn't, then you can make a new one.
 
-Report bugs against the [rasplex meta repository](https://github.com/RasPlex/RasPlex/issues) (this repo, there is a link to the issues page on the right ---->)
+Report general RasPlex bugs against the [rasplex meta repository](https://github.com/RasPlex/RasPlex/issues) (this repo, there is a link to the issues page on the right ---->)
+
+Report problems with the installer against [the installer directly](https://github.com/RasPlex/rasplex-installer/issues).
 
 ## Hardware and Version info
 
