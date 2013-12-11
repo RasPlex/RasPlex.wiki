@@ -1,6 +1,6 @@
 Submitting an issue is one of the best ways to get nagging problems fixed. It's pretty cool if you think about it, that you can work directly with the developers to help make RasPlex better! Submitting an issue will take some time, so please commit to owning the issue and pushing it forward. By submitting an issue, you are participating in development! Thank you so much.
 
-The more information you give us, the more likely we are to be able to solve the problem. 
+The more useful information you give us, the more likely we are to be able to solve the problem. 
 
 Vague issues create a lot of noise and will be filtered if they are not clarified.
 
