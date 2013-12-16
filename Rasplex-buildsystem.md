@@ -31,4 +31,23 @@ Inside the build folder are two important folders:
 
 Unlike XBMC, plex uses cmake as a build system. The specifics for raspberry pi are found in "plex/CMakeModules/PlatformConfigRPI.cmake"
 
-On the OpenELEC side of things, this is invoked through "packages/mediacenter/plex/plexht/build", which specifies some variables and flags for cmake. 
+On the OpenELEC side of things, this is invoked through "packages/mediacenter/plex/plexht/build", which specifies some variables and flags for cmake.
+
+Adding new files, or tracking new files added by upstream XBMC, involves modifying the existing CMakeList.txt files. There are lots of examples of this. Any changes specifically for raspberry pi should be wrapped in 'if(TARGET_RPI)', so that the changes can eventually be upstreamed to plexinc's plex-home-theater-public repo.
+
+## Debugging
+ 
+Ensure that you use the '-d' flag when building. We have a few tools already working for debugging:
+
++ gdb
++ strace
++ tcpdump
+
+But we are trying to add some profilers as well  
+
++ grof
++ oprofile 
++ systemtap
+
+We plan on either doing tandem releases of release / debug for each version from now on, or at least having debug symbols available.
+
