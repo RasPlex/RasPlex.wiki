@@ -1,4 +1,3 @@
-
 ## Development Architecture
 
 RasPlex uses OpenELEC primarily for its amazing cross compiler toolchain, but also for the packages that they provide that are required by XBMC. RasPlex is made up of two main components - OpenELEC, which provides the linux operating system that runs the other component - Plex Home Theater (PHT). PHT is build on the latest XBMC code, which is why it is possible to easily get it to run on the Raspberry Pi.
@@ -28,3 +27,8 @@ Inside the build folder are two important folders:
 + image - this is where all executables, etc end up, and what will become the root filesystem of the complete image
 + toolchain - this is where the cross compiler is placed, as well as any library dependencies or headers needed during linktime
 
+### PlexHT build system
+
+Unlike XBMC, plex uses cmake as a build system. The specifics for raspberry pi are found in "plex/CMakeModules/PlatformConfigRPI.cmake"
+
+On the OpenELEC side of things, this is invoked through "packages/mediacenter/plex/plexht/build", which specifies some variables and flags for cmake. 
