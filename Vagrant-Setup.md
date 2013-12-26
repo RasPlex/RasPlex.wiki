@@ -81,6 +81,15 @@ Edit the Vagrant file to your needs:
   config.vm.customize ["modifyvm", :id, "--ioapic", "on"] # needed for multiple CPUs
 ```
 
+In Vagrant Version 2, the syntax changed slightly, as the customize option was made to be virtualbox-specific:
+
+```ruby
+config.vm.provider :virtualbox do |v, override|
+  v.customize ["modifyvm", :id, "--memory", "8192"  
+  v.customize ["modifyvm", :id, "--cpus", "4"]
+end
+```
+
 Then restart the vm and verify that your settings were applied
 
 ```bash
