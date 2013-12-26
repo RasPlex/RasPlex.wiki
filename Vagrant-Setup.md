@@ -85,7 +85,7 @@ In Vagrant Version 2, the syntax changed slightly, as the customize option was m
 
 ```ruby
 config.vm.provider :virtualbox do |v, override|
-  v.customize ["modifyvm", :id, "--memory", "8192"  
+  v.customize ["modifyvm", :id, "--memory", "8192"] 
   v.customize ["modifyvm", :id, "--cpus", "4"]
 end
 ```
