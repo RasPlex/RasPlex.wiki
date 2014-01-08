@@ -70,3 +70,15 @@ tail -n 40 /storage/.plexht/temp/plexhometheater.old.log # give us the last 40 l
 ```
 
 Include the pastebin URLs in your bug report.
+
+# Feature requests
+
+Please keep in mind that we do not have the capacity to implement very many features beyond what is supported by OpenELEC and PlexHT. That being said, occasionally it makes sense to some features to RasPlex, such as the precaching we've recently added, and the automatic partition expanding.
+
+If you have a feature request, please use the 'enhancement' tag on the issue you've filed, and include:
+
++ The best possible description of the feature you can give (what it should do, in what situations)
++ Why this feature should be included
++ Any examples of where similar features have been implemented of reference (urls, other projects)
+
+Sometimes, if a feature is beyond our capability to develop, we can forward it to plex inc. They have more man power, and if the feature is genuinely a good idea, they might end up developing it for us.
