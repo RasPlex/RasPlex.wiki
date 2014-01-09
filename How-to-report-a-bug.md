@@ -71,6 +71,17 @@ tail -n 40 /storage/.plexht/temp/plexhometheater.old.log # give us the last 40 l
 
 Include the pastebin URLs in your bug report.
 
+## Packet Captures
+
+Most weird or sporadic issues are network related, in which case we really need you to provide us with a packet capture (pcap) file. You can generate a pcap file by sshing in and running a command like one of the following:
+
+```
+tcpdump -i eth0 port not 22 -X -s 1000 -c 1000 -w packets.pcap # dumps 1000 packets that aren't SSH to a file
+tcpdump -i eth0 port not 22  -w packets.pcap
+```
+
+Then use scp or a similar program like sftp to copy the packets.pcap file and post it to a service like dropbox or google drive, and provide us with the link.
+
 # Feature requests
 
 Please keep in mind that we do not have the capacity to implement very many features beyond what is supported by OpenELEC and PlexHT. That being said, occasionally it makes sense to some features to RasPlex, such as the precaching we've recently added, and the automatic partition expanding.
