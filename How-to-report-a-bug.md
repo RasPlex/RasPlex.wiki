@@ -2,7 +2,7 @@ Submitting an issue is one of the best ways to get nagging problems fixed. It's 
 
 The more useful information you give us, the more likely we are to be able to solve the problem. 
 
-Vague issues create a lot of noise and will be filtered if they are not clarified.
+Vague issues create a lot of noise and will be filtered or summarily closed if they are not clarified.
 
 Log files are most likely to give us what we need to debug the problem.
 
