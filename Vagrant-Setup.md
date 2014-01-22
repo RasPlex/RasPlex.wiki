@@ -13,7 +13,7 @@ It wouldn't be a bad idea to review the [Vagrant documentation](http://docs.vagr
 ## How do I use it?
 
 You'll need 2 things:
-+ Install the latest version of [Vagrant](http://downloads.vagrantup.com/) for your platform
++ Install the latest version of [Vagrant](http://www.vagrantup.com/downloads.html) for your platform
 + Install the latest version of [Virtualbox](https://www.virtualbox.org/wiki/Downloads) for your platform
 + A RasPlex Vagrantfile (details below)
 
