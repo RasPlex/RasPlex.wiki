@@ -4,4 +4,5 @@
   * [Setting up SD TV output](SD TV Output)
   * [Setting up LiveTV](LiveTV)
   * [Setting up GPIO LCD Display](GPIO-LCD)
-  * [Install RasPlex via GetRasPlex (Windows GUI Installer)](GetRasPlex Windows GUI)
+  * [Install RasPlex (Windows)](GetRasPlex Windows GUI)
+  * [Setting up RasPlex NFS Booting](NFS Booting Rasplex)
