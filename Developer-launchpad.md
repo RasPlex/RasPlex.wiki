@@ -47,6 +47,18 @@ The usage looks like this, from the root of the OpenELEC.tv repo:
 
 ![JUST SHIP IT](http://media.tumblr.com/65a941021547ad5284b970a6a299f08f/tumblr_inline_mw6ouyNQFQ1r3hlrl.gif)
 
+### Developer tools
+
+Stub! Add more details on tcpdump, gdb, strace, top, free, etc here
+
+#### vcdbg - debugging graphical issues
+
+vcdbg reloc shows available memory.
+
+vcdbg reloc |grep "[" | awk '{split($0,a," "); print a[12]}' | awk '{split($0,a,","); print a[1]}' | awk '{sum+=$1}END{print sum}'
+
+http://www.raspberrypi.org/forum/viewtopic.php?f=67&t=23185
+
 ### Issue management
 
 Please file issues against [the rasplex meta repo](https://github.com/RasPlex/RasPlex/issues?labels=bug&state=open), and pull issues from here for service.
