@@ -9,7 +9,7 @@ You have to experiment with the buttons on your remote to find out what buttons 
 ## Configuration & Tweaking Your Remote
 To do this one needs to:
 
-1. Create or tweak a file named _**remote.xml**_ to correct functions or add add missing functions to the CEC configuration.
+*1. Create or tweak a file named _**remote.xml**_ to correct functions or add add missing functions to the CEC configuration.
 
 This is an example of the contents of this remote.xml file:
 
