@@ -30,12 +30,12 @@ _**<keymap>**_
   _**</global>**_
 _**</keymap>**_
 
-2. This file is then moved to:
+* 2. This file is then moved to:
 **_/storage/.plexht/userdata/keymaps_**
 
 using an SSH connection from your computer to you Raspberry Pi.
 
-3. The Raspberry Pi must be restarted to read the new configuration file.
+* 3. The Raspberry Pi must be restarted to read the new configuration file.
 
 ***
 
