@@ -13,22 +13,22 @@ To do this one needs to:
 
 This is an example of the contents of this remote.xml file:
 
-_**<keymap>**_
-  _**<global>**_
-    _**<remote>**_
-      _**<back>Return</back>**_
-      _**<yellow>Play</yellow>**_
-      _**<blue>FastForward</blue>**_
-      _**<red>Rewind</red>**_
-      _**<green>Stop</green>**_
-      _**<left>Left</left>**_
-      _**<right>Right</right>**_
-      _**<up>Up</up>**_
-      _**<down>Down</down>**_
-      _**<select>Select</select>**_
-    _**</remote>**_
-  _**</global>**_
-_**</keymap>**_
+    <keymap>
+      <global>
+        <remote>
+          <yellow>Play</yellow>
+          <blue>FastForward</blue>
+          <red>Rewind</red>
+          <green>Stop</green>
+          <left>Left</left>
+          <right>Right</right>
+          <up>Up</up>
+          <down>Down</down>
+          <select>Select</select>
+        </remote>
+      </global>
+    </keymap>"
+
 
 * 2. This file is then moved to:
 **_/storage/.plexht/userdata/keymaps_**
