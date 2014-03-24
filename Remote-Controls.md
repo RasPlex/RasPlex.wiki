@@ -41,6 +41,7 @@ using an SSH connection from your computer to you Raspberry Pi.
 
 A full XMBC keyboad.xml file that you can tweak and rename remote.xml can be found at:
 https://raw.github.com/xbmc/xbmc/master/system/keymaps/keyboard.xml
+
 NOTE you can keep the whole file and just tweak the settings you want to try to get to work. Buttons configs that do not apply to your remote will be ignored as they cannot be mapped.
 The <global> section is a fall through - they will only be used if the button is not used...
 
