@@ -37,13 +37,19 @@ using an SSH connection from your computer to you Raspberry Pi.
 
 * 3. The Raspberry Pi must be restarted to read the new configuration file.
 
-***
+**__________________________________________________________________________**
+
+A full XMBC keyboad.xml file that you can tweak and rename remote.xml can be found at:
+https://raw.github.com/xbmc/xbmc/master/system/keymaps/keyboard.xml
+NOTE you can keep the whole file and just tweak the settings you want to try to get to work. Buttons configs that do not apply to your remote will be ignored as they cannot be mapped.
+The <global> section is a fall through - they will only be used if the button is not used...
+
+The actions that can be used are listed here:
+http://wiki.xbmc.org/index.php?title=Action_IDs
 
 More info on keymaps can be found at:
 http://wiki.xbmc.org/index.php?title=Keymap
 
-The actions that can be used are listed here:
-http://wiki.xbmc.org/index.php?title=Action_IDs
 
 
 
