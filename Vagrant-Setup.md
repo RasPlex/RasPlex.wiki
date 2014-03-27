@@ -1,12 +1,12 @@
 ## Why Virtual?
 
-Providing a virtual development environment lowers the barrier to entry. Since we require a linux based environment, this allows OS X and Windows users to run builds without a native linux solution. Basically, you just install vagrant, grab our vagrant file, run "vagrant up", and if you are on windows setup SSH - then you're good to go!
+Providing a virtual development environment lowers the barrier to entry. Since a Linux based environment is required, Vagrant allows OS X and Windows users to run builds without a native Linux solution. Basically, you just install Vagrant, grab our vagrant file, run "vagrant up", and if you are on windows setup SSH - then you're good to go!
 
-If you already have a native linux installation, the performance will be much better in than.
+If you already have a native Linux installation, the performance will be much better in that.
 
 ## What is it?
 
-We provide vagrant boxes that will run on OS X, Windows, and Linux. This box already has all dependencies and a build environment set up inside it, with the important repos already cloned.
+We provide Vagrant boxes that will run on OS X, Windows, and Linux. This box already has all dependencies and a build environment set up inside it, with the important repos already cloned.
 
 It wouldn't be a bad idea to review the [Vagrant documentation](http://docs.vagrantup.com/v2/).
 
@@ -17,11 +17,11 @@ You'll need 2 things:
 + Install the latest version of [Virtualbox](https://www.virtualbox.org/wiki/Downloads) for your platform
 + A RasPlex Vagrantfile (details below)
 
-To install Vagrant, download the appropriate package or installer from the downloads page, and install it using standard operating system procedures. On Windows and Mac OS X, the vagrant command should automatically be placed on your PATH. On other systems, you must add /opt/vagrant/bin to your PATH. You must also install virtualbox, which is the vagrant backend.
+To install Vagrant, download the appropriate package or installer from the downloads page, and install it using standard operating system procedures. On Windows and Mac OS X, the vagrant command should automatically be placed on your PATH. On other systems, you must add /opt/vagrant/bin to your PATH. You must also install Virtualbox, which is the Vagrant backend.
 
-### Special note for windows
+### Special note for Windows
 
-If you are on windows, you must also [install an ssh client](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html). You can get "vagrant ssh" working by following the instructions from [stackoverflow](http://stackoverflow.com/questions/9885108/ssh-to-vagrant-box-in-windows)
+If you are on Windows, you must also [install an ssh client](http://docs-v1.vagrantup.com/v1/docs/getting-started/ssh.html). You can get "Vagrant ssh" working by following the instructions from [stackoverflow](http://stackoverflow.com/questions/9885108/ssh-to-vagrant-box-in-windows)
 
 Download Putty: http://www.chiark.greenend.org.uk/~sgtatham/putty/
 
@@ -51,13 +51,13 @@ vagrant up
 ```
 
 
-## Setting up the vagrant box
+## Setting up the Vagrant Box
 
 Open up a terminal (command prompt on windows), and verify that vagrant is on the path by typing "vagrant -v". You should see output like "Vagrant 1.3.5".
 
 Then, make a directory called "rasplex" and change into it (mkdir, cd or chdir), and download the [Vagrantfile](http://sourceforge.net/projects/rasplex/files/vagrant/base-devenv/Vagrantfile/download) into it (or choose another Vagrantfile from one of the folders on [sourceforge](https://sourceforge.net/projects/rasplex/files/vagrant/), if any).
 
-The rest is a piece of cake, from the directory with Vagrantfile in it at the command line (cmd on windows, terminal on osx or linux), run:
+The rest is a piece of cake, from the directory with the Vagrantfile in it at the command line (cmd on windows, terminal on osx or linux), run:
 
 ```bash
 vagrant up # will automatically download and setup the image
@@ -101,7 +101,7 @@ free -m # how much free memory was detected? Should be close to --memory above
 
 ## Creating a Vagrant Box (advanced)
 
-If you'd like to create your own vagrant box to distribute, follow the guide to [[Creating a RasPlex Vagrant Box]]
+If you'd like to create your own Vagrant box to distribute, follow the guide to [[Creating a RasPlex Vagrant Box]]
 
 ## FAQ
 
@@ -115,15 +115,15 @@ or from the virtual machine to this /vagrant folder to share them with the host.
 ls /vagrant
 ```
 
-Q: Why vagrant and not just Virtualbox or VM Ware?
+Q: Why Vagrant and not just Virtualbox or VM Ware?
 ```
 A: Vagrant is a nice, easy wrapper for Virtuabox or VMWare, 
 and enables us to simply share these Vagrant files and run vagrant up 
 this reduces the barrier to entry even further by abstracting out the hard parts
 ```
 
-Q: I put my computer to sleep and now vagrant is acting WEIRD - what gives?
+Q: I put my computer to sleep and now Vagrant is acting WEIRD - what gives?
 ```
-A: This is a problem with virtualbox. Just reboot it with
+A: This is a problem with Virtualbox. Just reboot it with
 
 vagrant reload
