@@ -13,7 +13,7 @@ Report problems with the installer against [the installer directly](https://gith
 ## Before you report a new issue
 
 1. Make sure the issue is consistent - it has happened more than once, or it is something constant under some circumstance.
-2. Go to the [forums](https://forums.plexapp.com/index.php/forum/126-rasplex/) or [chatroom](http://chat.srvthe.net/) to try to see if this is a known issue, and get some front line help. Most problems can be solved before an issue is ever generated.
+2. Check if it's a known issue with a workaround defined on the [troubleshooting page](https://github.com/RasPlex/RasPlex/wiki/Troubleshooting). Go to the [forums](https://forums.plexapp.com/index.php/forum/126-rasplex/) or [chatroom](http://chat.srvthe.net/) to try to see if this is a known issue, and get some front line help. Most problems can be solved before an issue is ever generated.
 3. You **must** search for similar issues that have already been filed. If there is one, add more detail to it. If there isn't, then you can make a new one.
 
 
