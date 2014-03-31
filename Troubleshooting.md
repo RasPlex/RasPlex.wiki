@@ -8,7 +8,14 @@ While we work to fix these issues permanently, we are keeping a list of known wo
 
 ## Rasplex rc1 fails to update to rc2 giving 'checksum error'
 
-This has been reported by some users, and unfortunately we don't know the cause yet other than it appears to be an actual checksum error. Currently there is no way to retry a failed update, but manually deleting '.plexht/userdata/plexupdateinfo.xml' via ssh will allow it. Otherwise, please flash rc2 manually, or wait for rc3.
+This has been reported by some users, and appears to have been caused by a conflict between the OpenELEC update system and the plex update system. Just waiting for the OpenELEC system to get rc2 and install it should resolve the problem.
+
+Currently there is no way to retry a failed update, but manually deleting'.plexht/userdata/plexupdateinfo.xml' via ssh will allow it.
+
+
+Otherwise, please flash rc2 manually, or wait for rc3.
+
+
 
 ## Rasplex crashes once it finds a local server, or soon after boot
 
