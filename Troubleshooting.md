@@ -6,6 +6,10 @@ While RasPlex works seamlessly out of box for most people, there are a number of
 
 While we work to fix these issues permanently, we are keeping a list of known workarounds for existing problems here.
 
+## Rasplex rc1 fails to update to rc2 giving 'checksum error'
+
+This has been reported by some users, and unfortunately we don't know the cause yet other than it appears to be an actual checksum error. Please flash rc2 manually, or wait for rc3.
+
 ## Rasplex crashes once it finds a local server, or soon after boot
 
 The workaround is to run a full cleanup on your media server. Reference issue: https://github.com/RasPlex/RasPlex/issues/112
