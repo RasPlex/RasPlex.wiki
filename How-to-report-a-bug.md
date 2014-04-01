@@ -45,12 +45,38 @@ Report problems with the installer against [the installer directly](https://gith
 
 Find the IP of rasplex from your router, or by going into "RasPlex Settings, connections". Sometimes just using "rasplex" will or "rasplex.local" work, but this isn't reliable.
 
-SSH in to RasPlex (if you are on windows you will have to download [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) using username "plexuser" password "rasplex", and get us the following file:
+SSH in to RasPlex (if you are on windows you will have to download [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) 
+Using username "plexuser" password "rasplex", and get us the following file:
 
-/storage/.plexht/temp/plexhometheater.old.log (the log file from the previous run rotates from "plexhometheater.log" to this after plex restarts from crash or reboot. If debugging a running plex, use "plexhometheater.log")
+**/storage/.plexht/temp/**
+
+You want to copy either the:
+
+**plexhometheater.old.log**
+
+or
+
+**plexhometheater.log**
+
+If the Raspberry Pi has restarted from crash or reboot then copy the "plexhometheater.old.log". 
+
+If the Raspberry Pi is still running  while you are debugging then copy "plexhometheater.log".
 
 
-Put the contents in pastebin, either using a pastebin script or copying the output of "cat" from the buffer.
+Put the contents in pastebin. To do this:
+
+**Either:**
+
+Copy the contents of the log file and paste into http://pastebin.com/
+Give it a Paste Name / Title
+Click SUBMIT button.
+It will then sho wyou the resultinging paste bin page.
+Copy the URL (eg http://pastebin.com/a4PLs1mX) to include with your bug report.
+
+**Or:**
+
+Using a pastebin script or by copying the output of "cat" from the buffer.
+
 
 A very useful way to trim down the logs is "grep -i error /storage/.plexht/temp/plexhometheater.log" to submit only errors.
 
