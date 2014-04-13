@@ -1,6 +1,6 @@
 ## Motivation
 
-If you already have a Linux box, setting up a native development environment will be substantially more performant than a virtual box. This is more for technically savvy devs, who are familiar enough with linux to set things up.
+If you already have a Linux box, setting up a native development environment will be substantially more performant than a virtual box. This is more for technically savvy devs, who are familiar enough with linux to set things up. These are the same steps that we perform to generate our Vagrantfile. You may want to follow these steps if you don't use Vagrant (for instance, Parallels is faster on OS X).
 
 ## Setup
 
