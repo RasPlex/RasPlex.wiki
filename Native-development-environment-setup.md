@@ -4,14 +4,14 @@ If you already have a Linux box, setting up a native development environment wil
 
 ## Setup
 
-Since there are too many flavours of linux to cover here, we'll assume you know how to use your distro's package manager, and leave it at that. The instructions provided are for Ubuntu, but Gentoo or Archlinux (or even some Redhat based garbage) should work as well. Use a recent Linux, such as Ubuntu 13.10 or 14.04 if it's been released by now. The most important thing needed is a recent linux
+Since there are too many flavours of linux to cover here, we'll assume you know how to use your distro's package manager, and leave it at that. The instructions provided are for Ubuntu, but Gentoo or Archlinux (or even some Redhat based garbage) should work as well. Use a recent Linux, such as Ubuntu 13.10 or 14.04 if it's been released by now. The most important thing needed is a recent linux with git 1.82 or greater.
 
 ```
 sudo apt-get install git
 git clone https://github.com/RasPlex/RasPlex.git
 cd RasPlex
 git submodule init
-git submodule update
+git submodule update --remote
 cd OpenELEC.tv
 sudo apt-get install openjdk-7-jdk # 6 should be fine too
 sudo apt-get install ninja-build
