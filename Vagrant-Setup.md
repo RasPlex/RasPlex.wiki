@@ -55,17 +55,19 @@ vagrant up
 
 Open up a terminal (command prompt on windows), and verify that vagrant is on the path by typing "vagrant -v". You should see output like "Vagrant 1.3.5".
 
-Then, make a directory called "rasplex" and change into it (mkdir, cd or chdir), and download the [Vagrantfile](http://sourceforge.net/projects/rasplex/files/vagrant/base-devenv/Vagrantfile/download) into it (or choose another Vagrantfile from one of the folders on [sourceforge](https://sourceforge.net/projects/rasplex/files/vagrant/), if any).
+Then, make a directory called "rasplex" and change into it (mkdir, cd or chdir), and download the [Vagrantfile](https://github.com/RasPlex/vagrant/releases) (not the .box file).
 
-The rest is a piece of cake, from the directory with the Vagrantfile in it at the command line (cmd on windows, terminal on osx or linux), run:
+The rest is a piece of cake, from the directory with the Vagrantfile in it at the command line (cmd on windows, terminal on osx or linux), run (note: DO NOT use sudo for any vagrant commands, this will mess up permissions):
 
 ```bash
 vagrant up # will automatically download and setup the image
 vagrant ssh # gets you in, except on windows, without private key setup, see above for details /setup.
-./setup.sh # inside the image, clones OpenELEC repo.
+cd RasPlex
+bash ./setup.sh # This will clone all the rasplex repos.
+cd OpenELEC.tv ./buildman -wrlfi
 ```
 
-**Please note** that the vagrant box is 300MB, so the download may take a while depending on your connection speed.
+**Please note** that the vagrant box is 500MB, so the download may take a while depending on your connection speed.
 
 You should now be in your vagrant box!
 
@@ -99,6 +101,15 @@ nproc # how many cores were recognized? Should match --cpus above
 free -m # how much free memory was detected? Should be close to --memory above
 ```
 
+## Graphical vagrant
+
+If you're more comfortable with a GUI, you can [enable it](http://stackoverflow.com/questions/19013851/enabling-gui-in-vagrantfile-settings) in the vagrant file:
+
+```
+config.vm.provider "virtualbox" do |v|
+    v.gui = true
+end
+```
 ## Creating a Vagrant Box (advanced)
 
 If you'd like to create your own Vagrant box to distribute, follow the guide to [[Creating a RasPlex Vagrant Box]]
