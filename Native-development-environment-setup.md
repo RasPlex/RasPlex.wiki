@@ -4,21 +4,22 @@ If you already have a Linux box, setting up a native development environment wil
 
 ## Setup
 
-Since there are too many flavours of linux to cover here, we'll assume you know how to use your distro's package manager, and leave it at that.
+Since there are too many flavours of linux to cover here, we'll assume you know how to use your distro's package manager, and leave it at that. The instructions provided are for Ubuntu, but Gentoo or Archlinux (or even some Redhat based garbage) should work as well. Use a recent Linux, such as Ubuntu 13.10 or 14.04 if it's been released by now. The most important thing needed is a recent linux
 
-First things first, you'll need git. While you're at it, make a github account if you don't already have one.
-
-Clone our [fork of openelec](https://github.com/RasPlex/OpenELEC.tv), and checkout the "rasplex-dev" branch (unless someone in chat tells you to use a different branch).
-
-From there, run "dobuild" as so:
-
-```bash
-./buildman -h
+```
+sudo apt-get install git
+git clone https://github.com/RasPlex/RasPlex.git
+cd RasPlex
+git submodule init
+git submodule update
+cd OpenELEC.tv
+sudo apt-get install openjdk-7-jdk # 6 should be fine too
+sudo apt-get install ninja-build
+./buildman -wrlfi 
 ```
 
 
-
-This will automatically clone plex-home-theater, then it will start the normal OpenELEC build. OpenELEC will look for things it needs on the path, and if it doesn't find them it will complain, but tell you what it needs. Follow your distro's documentation to get all the needed dependencies. Usually, java is the most painful thing to install, but openjdk will do just fine.
+This will automatically clone plex-home-theater, then it will start the normal OpenELEC build. OpenELEC will look for things it needs on the path, and if it doesn't find them it will complain, but tell you what it needs. It should be able to automatically install whatever it doesn't have. Follow your distro's documentation to get all the needed dependencies. Usually, java is the most painful thing to install, but openjdk will do just fine.
 
 After about 4-6 hours, depending on how beefy your hardware is, you'll have an image file sitting in the 'tmp' folder of your openelec.tv repo. You can dd this to an sd card (say, /dev/sdh) with:
 
