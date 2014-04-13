@@ -11,7 +11,7 @@ sudo apt-get install git
 git clone https://github.com/RasPlex/RasPlex.git
 cd RasPlex
 git submodule init
-git submodule update --remote
+git submodule update --remote --recursive
 cd OpenELEC.tv
 sudo apt-get install openjdk-7-jdk # 6 should be fine too
 sudo apt-get install ninja-build
