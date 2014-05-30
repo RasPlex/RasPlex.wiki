@@ -21,11 +21,13 @@ Report problems with the installer against [the installer directly](https://gith
 
 ### Required
 
++ Serial number of your pi (new!)
++ Crash ID, if known - you can get this from the debug log if a crash was sent (new!)
 + Size of Raspberry Pi (256, 512)
 + Type of SD card (SDHC class 10?)
 + Internet connection type (Ethernet or Wifi)
 + **Version of RasPlex** (if not the latest, please see if the problem exists on latest first)
-+ Log files
++ Log files (ensure that you enable "debug logging in Preferences -> System -> advanced" and try to reproduce the issue)
 + How did you install rasplex? (gui installer, win32 disk imager, what platform OSX/Win/Linux?)
 + Best description you can give of the problem
 + Steps to reproduce (what were you doing when it happened? Can you make it happen again?)
