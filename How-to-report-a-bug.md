@@ -4,7 +4,7 @@ The more useful information you give us, the more likely we are to be able to so
 
 Vague issues create a lot of noise and will be filtered or summarily closed if they are not clarified.
 
-Log files are most likely to give us what we need to debug the problem.
+Log files are and crash ids / serial numbers are the most likely to give us what we need to debug the problem.
 
 Report general RasPlex bugs against the [rasplex meta repository](https://github.com/RasPlex/RasPlex/issues) (this repo, there is a link to the issues page on the right ---->)
 
@@ -45,7 +45,7 @@ Report problems with the installer against [the installer directly](https://gith
 
 ## Log files
 
-Find the IP of rasplex from your router, or by going into "RasPlex Settings, connections". Sometimes just using "rasplex" will or "rasplex.local" work, but this isn't reliable.
+Find the IP of rasplex from your router, or by going into "RasPlex Settings, connections". Sometimes just using "rasplex" will or "rasplex.local" work, but this isn't reliable. Ensure that you have debug logging enabled while you reproduce your problem (Preferences -> System -> Advanced).
 
 SSH in to RasPlex (if you are on windows you will have to download [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) 
 Using username "plexuser" password "rasplex", and get us the following file:
