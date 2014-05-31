@@ -1,4 +1,4 @@
-tl;dr give us useful information or we can't help you. Minimum: Serial number, crash ID (if known), rasplex version, and plex media server version with a description of the bug. Without this, your issue will probably be closed or ignored as it's just adding to the noise.
+tl;dr give us useful information or we can't help you. Minimum: Serial number, crash ID (if known),  debug logs, rasplex version, and plex media server version with a description of the bug. Without this, your issue will probably be closed or ignored as it's just adding to the noise.
 
 Submitting an issue is one of the best ways to get nagging problems fixed. It's pretty cool if you think about it, that you can work directly with the developers to help make RasPlex better! Submitting an issue will take some time, so please commit to owning the issue and pushing it forward. By submitting an issue, you are participating in development! Thank you so much.
 
