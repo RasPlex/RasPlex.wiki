@@ -6,3 +6,4 @@
   * [Setting up GPIO LCD Display](GPIO-LCD)
   * [Install RasPlex (Windows)](GetRasPlex Windows GUI)
   * [Setting up RasPlex NFS Booting](NFS Booting Rasplex)
+  * [Adding items to the Play Queue]
