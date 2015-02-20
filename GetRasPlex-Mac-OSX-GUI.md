@@ -8,6 +8,7 @@
 <p>Save it to the RasPlex folder you made a moment ago.</p>
 
 <h2>Install RasPlex on your SD Card</h2>
-<p>Navigate to your RasPlex folder and double click on <b>GetRasplex.dmg</b> and a window will open, drag GetRasplex to the Application Folder</p>
-<p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/getrasplex_zps196a7908.png" alt="Run GetRasPlex" /></p>
+<p>Navigate to your RasPlex folder and double click on <b>GetRasPlex.dmg</b> and a window will open.</p>
+<p><img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/Screen%20Shot%202015-02-20%20at%2012.14.14_zpshkcnmgqk.png" /></p>
+<p>Drag GetRasPlex to the Application Folder</p>
 <p>GetRasPlex should have opened as shown in the image below. </p>
