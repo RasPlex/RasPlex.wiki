@@ -4,4 +4,5 @@
 
 <h2>Download GetRasPlex</h2>
 <p>Before you download GetRasPlex, I suggest making a folder in your Downloads folder called RasPlex and a folder within it named Images to store your downloaded images.</p>
-<p>Download GetRasPlex from <a 
+<p>Download GetRasPlex from <a href="https://github.com/RasPlex/RasPlex/releases/download/0.5.1/GetRasplex.dmg" target="_blank" >here</a>.</p>
+<p>Save it to the  RasPlex folder you made a moment ago.</p>
