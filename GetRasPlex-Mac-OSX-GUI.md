@@ -5,4 +5,9 @@
 <h2>Download GetRasPlex</h2>
 <p>Before you download GetRasPlex, I suggest making a folder in your Downloads folder called RasPlex and a folder within it named Images to store your downloaded images.</p>
 <p>Download GetRasPlex from <a href="https://github.com/RasPlex/RasPlex/releases/download/0.5.1/GetRasplex.dmg" target="_blank" >here</a>.</p>
-<p>Save it to the  RasPlex folder you made a moment ago.</p>
+<p>Save it to the RasPlex folder you made a moment ago.</p>
+
+<h2>Install RasPlex on your SD Card</h2>
+<p>Navigate to your RasPlex folder and double click on <b>GetRasplex.dmg</b> and a window will open, drag GetRasplex to the Application Folder</p>
+<p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/getrasplex_zps196a7908.png" alt="Run GetRasPlex" /></p>
+<p>GetRasPlex should have opened as shown in the image below. </p>
