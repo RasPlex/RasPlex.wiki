@@ -12,6 +12,7 @@
 <p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/getrasplex_zps196a7908.png" alt="Run GetRasPlex" /></p>
 <p>GetRasPlex should have opened as shown in the image below. </p>
 <p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/rasplex_zpsa37e6935.png" alt="RasPlex Windows Installer GUI" /></p>
+<p>If you want to Update the Links to ensure that you have access to the latest builds click on 'Update Links', make sure that you do this before progressing to the next step.</p>
 <p>Next, Select which version of RasPlex you'd like to download. In this guide we'll be selecting <b>"current"</b> which will download the most current stable release.</p>
 <p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/rasplex-version_zps4bdcb632.png" alt="Select Version" /></p>
 <p>Click on <b>"Download"</b> to begin the download process.</p>
