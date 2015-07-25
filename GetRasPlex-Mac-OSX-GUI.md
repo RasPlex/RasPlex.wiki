@@ -13,6 +13,7 @@
 <h2>Install RasPlex on your SD Card</h2>
 <p>Launch the GetRasPlex application. A Terminal window will be launched, enter your Mac's admin password and GetRasPlex should open as shown in the image below.</p>
 <img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/Screen%20Shot%202015-03-12%20at%2014.22.10_zps4ie7rotd.jpg">
+<p>If you want to Update the Links to ensure that you have access to the latest builds click on 'Update links', make sure that you do this before progressing to the next step.</p>
 <p>Next, select which model of Raspberry Pi you want to create an install for. In this guide we'll be selecting "Raspberry Pi2".</p>
 <img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/Screen%20Shot%202015-03-12%20at%2014.22.39_zpsctuzpy2l.jpg">
 <p>Next, select which version of RasPlex you'd like to download. In this guide we'll be selecting "0.5.1" which will download that release.</p>
