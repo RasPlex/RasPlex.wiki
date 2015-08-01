@@ -15,7 +15,7 @@ Connect the Receiver Pins with your RPi as follows:
 
 Pinout details can be found at <http://www.panu.it/raspberry/>
 
-Additional useful info can be fount at <http://aron.ws/projects/lirc_rpi/>
+Additional useful info can be found at <http://aron.ws/projects/lirc_rpi/>
 
 ### RasPlex setup
 
