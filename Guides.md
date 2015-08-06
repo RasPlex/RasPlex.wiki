@@ -4,7 +4,6 @@
   * [Setting up SD TV output](SD TV Output)
   * [Setting up LiveTV](LiveTV)
   * [Setting up GPIO LCD Display](GPIO-LCD)
-  * [Install RasPlex (Windows)](GetRasPlex Windows GUI)
-  * [Install Rasplex (OSX)](GetRasPlex Mac OSX GUI)
+  * [Install Rasplex](GetRasPlex Mac OSX GUI)
   * [Setting up RasPlex NFS Booting](NFS Booting Rasplex)
   * [Adding items to the Play Queue]
