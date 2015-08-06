@@ -1,4 +1,4 @@
-<h1>Install RasPlex using GetRasplex (Mac OSX GUI)</h1>
+<h1>Install Rasplex using GetRasPlex for OSX or Windows GUI</h1>
 
 <p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/rasplex-logo_zpscd579750.png" alt="how to install RasPlex in OSX" /><img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/OS-X-Mavericks-logo_zpsrutlgnud.png" alt="how to install RasPlex in OSX" /><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/Windows-logo_zps27ec687d.png" alt="how to install RasPlex in windows" /></p>
 
