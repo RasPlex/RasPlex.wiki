@@ -1,17 +1,20 @@
 <h1>Install RasPlex using GetRasplex (Mac OSX GUI)</h1>
 
-<p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/rasplex-logo_zpscd579750.png" alt="how to install RasPlex in OSX" /><img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/OS-X-Mavericks-logo_zpsrutlgnud.png" alt="how to install RasPlex in OSX" /></p>
+<p><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/rasplex-logo_zpscd579750.png" alt="how to install RasPlex in OSX" /><img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/OS-X-Mavericks-logo_zpsrutlgnud.png" alt="how to install RasPlex in OSX" /><img src="http://i994.photobucket.com/albums/af63/the_ups/rasplex/Windows-logo_zps27ec687d.png" alt="how to install RasPlex in windows" /></p>
 
 <h2>Download GetRasPlex</h2>
 <p>Before you download GetRasplex, I suggest making a folder in your Downloads folder called Rasplex and a folder within it named Images to store your downloaded images.</p>
 <p>Download GetRasPlex from <a href="https://github.com/RasPlex/RasPlex/releases/download/0.5.1/GetRasplex.dmg" target="_blank" >here</a>.</p>
 <p>Save it to the RasPlex folder you made a moment ago.</p>
+<p><b>For OSX users:</b></p>
 <p>Navigate to your RasPlex folder and double click on <b>GetRasplex.dmg</b> and a window will open.</p>
 <img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/Screen%20Shot%202015-02-20%20at%2012.14.14_zpshkcnmgqk.png">
 <p>Drag GetRasplex to the Application Folder.</p>
+<p><b>For Windows users:</b></p>
+<p>Copy the GetRasplex.exe file to your Programs folder</p>
 
 <h2>Install RasPlex on your SD Card</h2>
-<p>Launch the GetRasPlex application. A Terminal window will be launched, enter your Mac's admin password and GetRasPlex should open as shown in the image below.</p>
+<p>Launch the GetRasPlex application (for OSX users, a Terminal window will be launched, enter your Mac's admin password) and GetRasPlex should open as shown in the image below.</p>
 <img src="http://i76.photobucket.com/albums/j15/RasplexNedtheNerd/Rasplex/Screen%20Shot%202015-03-12%20at%2014.22.10_zps4ie7rotd.jpg">
 <p>If you want to Update the Links to ensure that you have access to the latest builds click on 'Update links', make sure that you do this before progressing to the next step.</p>
 <p>Next, select which model of Raspberry Pi you want to create an install for. In this guide we'll be selecting "Raspberry Pi2".</p>
