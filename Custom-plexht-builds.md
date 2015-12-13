@@ -7,8 +7,8 @@ Place your files as follows:
 
  original folder  | override folder
  ---------------- | ----------------
-  `/usr/lib/plexhometheater`  | `/storage/debug/plexht`
- `/usr/share/xbmc` | `/storage/debug/plexht/xbmc`  
+  `/usr/lib/plexht`  | `/storage/debug/plexht`
+ `/usr/share/XBMC` | `/storage/debug/plexht/xbmc`  
 
 PlexHT has to be restarted to get your stuff to replace the original ones.
 
