@@ -1,6 +1,6 @@
 Auto-update is now a feature of Rasplex.
 
-Go to Preferences -> Sytem -> Software Update
+Go to Preferences -> System -> Software Update
 
 Select or deselect 'Automatically check for updates' and select the appropriate release channel, either stable or Pre-release.
 
