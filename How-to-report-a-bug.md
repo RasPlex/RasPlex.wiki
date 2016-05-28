@@ -50,7 +50,7 @@ Report problems with the installer against [the installer directly](https://gith
 Find the IP of rasplex from your router, or by going into "RasPlex Settings, connections". Sometimes just using "rasplex" will or "rasplex.local" work, but this isn't reliable. Ensure that you have debug logging enabled while you reproduce your problem (Preferences -> System -> Advanced).
 
 SSH in to RasPlex (if you are on windows you will have to download [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) 
-Using username "plexuser" password "rasplex", and get us the following file:
+Using username "root" password "rasplex", and get us the following file:
 
 **/storage/.plexht/temp/**
 
@@ -91,7 +91,7 @@ Put it in a pastebin, and include the URL here.
  
 ```bash
 
-ssh plexuser@rasplex.local # or whatever the ip is
+ssh root@rasplex.local # or whatever the ip is
 (enter password "rasplex")
 grep -i error /storage/.plexht/temp/plexhometheater.log # use plexhometheater.old.log if plex crashed
 (go to pastebin.com and copy the results of the above to a log)
