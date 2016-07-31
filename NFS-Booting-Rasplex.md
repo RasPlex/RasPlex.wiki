@@ -1,5 +1,7 @@
 This is a basic overview for quick-configuration of NFS with RasPlex.
 
+Note: This does *not* work with current versions of RasPlex, as the included kernel does not have NFS support compiled in. I was able to get it working with a custom compile of the kernel though.
+
 Disclaimer: I use Debian for my Linux needs; commands may differ for your preferred flavor.
 
 First up, install the NFS server package (I also list 7zip here as we need it later):
