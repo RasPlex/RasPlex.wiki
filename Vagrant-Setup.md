@@ -64,7 +64,8 @@ vagrant up # will automatically download and setup the image
 vagrant ssh # gets you in, except on windows, without private key setup, see above for details /setup.
 cd RasPlex
 bash ./setup.sh # This will clone all the rasplex repos.
-cd OpenELEC.tv ./buildman -wrlfi
+cd OpenELEC.tv
+./buildman -wrlfi
 ```
 
 **Please note** that the vagrant box is 500MB, so the download may take a while depending on your connection speed.
