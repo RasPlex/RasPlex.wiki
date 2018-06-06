@@ -4,7 +4,7 @@
 
 <h2>Download GetRasPlex</h2>
 <p>Before you download GetRasplex, I suggest making a folder in your Downloads folder called Rasplex and a folder within it named Images to store your downloaded images.</p>
-<p>Download GetRasPlex from <a href="https://github.com/RasPlex/rasplex-installers/releases/download/1.0.1/GetRasplex-1.0.1.dmg" target="_blank" >here</a> for OSX, or <a href="https://github.com/RasPlex/rasplex-installer/releases/download/1.0.1/GetRasplex-win7-32.1.0.1.exe" >here</a> for Windows.</p>
+<p>Download GetRasPlex from <a href="https://github.com/RasPlex/rasplex-installer/releases/download/1.0.1/GetRasplex-1.0.1.dmg" target="_blank" >here</a> for OSX, or <a href="https://github.com/RasPlex/rasplex-installer/releases/download/1.0.1/GetRasplex-win7-32.1.0.1.exe" >here</a> for Windows.</p>
 <p>Save it to the RasPlex folder you made a moment ago.</p>
 <p><b>For OSX users:</b></p>
 <p>Navigate to your RasPlex folder and double click on <b>GetRasplex.dmg</b> and a window will open.</p>
